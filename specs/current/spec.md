@@ -8,12 +8,17 @@ prototype. Those two files are retained unchanged as **historical artifacts**; w
 they disagree with this file, this file governs. See `specs/README.md` for the
 consolidation record.
 
-**Branch**: `a4-living-liushuxin` · **Consolidated**: 2026-11-24
+**Branch**: `a4-living-liushuxin` · **Consolidated**: 2026-11-24 · **Revised**:
+2026-11-24 for A4-CR-1 (draft-aware concurrent editing). **Revision status: draft
+pending human specification review; not yet approved for planning.**
 
 **Input**: A3 goal model (`docs/goal-model.md`, A3-G01..08, R-01..08, D01..12),
 V2 model overlay (`docs/goal-model-v2.md`), Step 4 findings RQ-01, RQ-02, ID-01
-(`docs/evaluation-v1/findings.md`). AI-assisted technical work; not the
-student-authored Learning Log. No new stakeholder interview or approval is claimed.
+(`docs/evaluation-v1/findings.md`), and change request **A4-CR-1** from Frank,
+dispatcher, with requirement **A4-QR-01** and acceptance criteria **AC-1..AC-3** as
+supplied in the A4 assignment. AI-assisted technical work; not the
+student-authored Learning Log. No new stakeholder interview or approval is claimed;
+CR-1 is taken as supplied, not re-elicited.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -194,11 +199,68 @@ required preserved focus; ID-01 violated them.
 2. **AS-25** A same-origin update preserves an active contact draft/focus, and a
    stale submission is rejected.
 
+---
+
+### User Story 8 (A4-CR-1) - Compare a peer change with my unsaved dispatch draft (Priority: P1)
+
+Frank (dispatcher): "The form warns me that someone changed the trip, but I still
+cannot compare the new arrival time with what I was typing before I decide what to
+save. I need to see what changed without throwing away my draft." Without the
+comparison a dispatcher either discards a correct update or resubmits an outdated
+one, and the rider then gets a wrong pickup time during a disruption.
+
+**Why this priority**: It concerns error prevention in the existing pickup-
+information editor during a disruption, when wrong rider information is most
+harmful. It extends the existing stale-write guard (FR-005); it does not replace it
+with automatic overwriting.
+
+**Independent Test**: Two same-origin tabs in shared/durable mode. Tab A enters an
+unsaved draft on a leg; tab B saves a different ETA/status for the same leg. Tab A
+compares, then keeps its draft or adopts the latest values, without re-typing.
+Fixtures F1–F5 in **A4 acceptance criteria** below.
+
+**Acceptance Scenarios**:
+
+1. **AS-26** *(comparison, AC-1)* Given tab A holds an unsaved dispatch draft and tab
+   B saves a newer revision, when tab A shows its changed-data warning, then tab A
+   shows, without any further activation, the draft ETA and status and the latest
+   saved ETA and status side by side, each labeled by source ("Your unsaved draft" /
+   "Latest saved"), with the saved revision identified as changed. An unavailable
+   ETA reads "Estimate unavailable" in either column, never a time or zero. The
+   draft acceptance checkbox remains as the dispatcher left it. Showing or reading
+   the comparison writes nothing, creates no notice and changes no draft field.
+2. **AS-27** *(keep draft, AC-2)* Given the comparison, when the dispatcher
+   explicitly chooses to keep the draft and saves, then the draft ETA, status and
+   acceptance are submitted against the reviewed saved revision with no re-entry.
+   Existing validation, no-op, terminal, immutable-window and event-priority rules
+   (FR-010) apply to the result unchanged.
+3. **AS-28** *(preview and return, AC-3)* Given the comparison, when the dispatcher
+   chooses the latest saved values, then the form previews B's saved ETA and status
+   with the acceptance checkbox unchecked (B's acceptance is not a stored fact and
+   is not invented). Before saving, the dispatcher can return to the draft and
+   recovers the exact original ETA, status and acceptance without typing. Neither
+   preview nor return writes, creates a notice or discards the original draft.
+4. **AS-29** *(adopt latest, AC-3)* Given the latest-values preview, when the
+   dispatcher saves without other edits, then the result matches the current record
+   and is a no-op (no revision increment, no notice, no new as-of time), and the
+   form leaves the warning state showing the current revision. Any new assertion of
+   driver acceptance requires the dispatcher to check the box explicitly.
+5. **AS-30** *(further peer update, AC-2 race)* Given the dispatcher has reviewed
+   revision N and chosen a candidate, when another peer save creates revision N+1
+   before tab A saves, then the earlier choice no longer authorizes a save: an
+   attempted save is rejected with the stale-revision error, the comparison shows
+   revision N+1's values, the original draft and the chosen candidate are retained,
+   and a fresh explicit choice against N+1 is required before any save succeeds.
+   No write uses an unreviewed revision; no notice is fabricated or duplicated.
+
 ### Cross-cutting Scenarios
 
 1. **AS-15** Given sequential commands in the same demo session, including two
    same-origin tabs, then rider and dispatch read the same revision and values.
-   A stale editor cannot overwrite a newer revision; it receives a refresh prompt.
+   A stale editor cannot overwrite a newer revision. *(Revised by A4-CR-1:)* a stale
+   dispatch pickup-information editor holding a draft receives the draft-aware
+   comparison of AS-26..30 instead of a refresh that discards the draft; the
+   contact, demo-clock and channel forms keep their existing refresh prompt.
 2. **AS-16** Using keyboard only, a rider can select a leg, read notices, acknowledge
    a delivered notice, and submit a contact request. Controls have labels, visible
    focus and non-color status text; significant updates are announced without
@@ -228,6 +290,21 @@ required preserved focus; ID-01 violated them.
   not leak into the other leg's display. Both legs belong to one fictional rider.
 - Storage unavailable, another tab's update and an unreachable contact outcome have
   explicit feedback. Production multi-user delivery/concurrency is out of scope.
+- *(A4-CR-1)* A peer save to the **other** leg also advances the shared revision.
+  The comparison then shows that this leg's latest saved ETA/status are unchanged;
+  an explicit choice is still required because saving is revision-guarded.
+- *(A4-CR-1)* An editor with no unsaved draft simply shows the latest values; no
+  comparison is needed. In temporary single-tab mode there are no peer updates.
+- *(A4-CR-1)* If the draft equals the latest saved ETA/status, keeping it is a
+  no-op save, like AS-29.
+- *(A4-CR-1)* Keeping a draft whose ETA is unavailable after a peer saved a known
+  ETA creates the unavailable notice required by FR-010 (F5); keeping a draft
+  status earlier in the vocabulary than the peer's (F4: scheduled after en route)
+  is not newly restricted.
+- *(A4-CR-1)* Validation errors on a kept draft (e.g. an invalid time) leave the
+  draft and comparison in place with an associated error; nothing is written.
+- *(A4-CR-1)* The draft lives only in the tab (not saved, not shared); reloading or
+  closing the tab may lose it. Loading a scenario/reset clears drafts as before.
 
 ## Requirements *(mandatory)*
 
@@ -242,8 +319,8 @@ or added by the V2 overlay (V2 wording governs over the superseded V1 paragraph)
 | **FR-002 / R-02** | V2 revised | Show operational status, ETA/as-of and its usability using FR-017; explicitly show unknown, ahead-of-window and delayed information. An elapsed estimate must not imply usable current pickup information. | A3-G02; S:G-8, J:G-15/16/20, Q:G-23; SJ31,34; RQ-01 | AS-01..04,08,18..20 |
 | **FR-003 / R-03** | V2 revised | Generate a distinct delay notice when valid ETA exceeds saved window end; record whether discovery was before the end. Distinguish discovery-before-end from recorded-delivery-before-end via FR-018. | A3-G03/G08; S:G-9, J:G-17, Q:G-26; SJ18,21,34; SF25; RQ-02 | AS-05..08,21..23 |
 | **FR-004 / R-04** | V1 | Support mock contact requests with trip/ETA snapshot and visible receipt, without rescheduling; reviewed-only workflow. | A3-G04; S:G-10; SJ21,23 | AS-13,14,25 |
-| **FR-005 / R-05** | V1 | Keep sequential rider/dispatch status and message views consistent in one browser demo session (shared revisions); reject stale overwrites. | A3-G05; S:G-23, J:G-29/32, partial Q:G-89; SF27,31,33 | AS-02,15,17,25 |
-| **FR-006 / R-06** | V2 clarified | Apply scoped accessible operation, labels, focus, announcements, contrast and non-color information to all rider interactions; focus preservation after acknowledgement per FR-019. | A3-G06; S:G-31, partial S:G-12/Q:G-12; SD25,SJ34; ID-01 | AS-16,24,25 |
+| **FR-005 / R-05** | V1; A4 extended | Keep sequential rider/dispatch status and message views consistent in one browser demo session (shared revisions); reject stale overwrites. A stale dispatch pickup-information draft is resolved through the reviewed choice of FR-020, never by silent overwrite or silent discard. | A3-G05; S:G-23, J:G-29/32, partial Q:G-89; SF27,31,33; A4-CR-1 | AS-02,15,17,25,26..30 |
+| **FR-006 / R-06** | V2 clarified; A4 extended | Apply scoped accessible operation, labels, focus, announcements, contrast and non-color information to all rider interactions; focus preservation after acknowledgement per FR-019. The FR-020 review controls are keyboard reachable in logical order, named, and keep focus on a meaningful control (never the document body) through peer updates, choices, rejection and save. | A3-G06; S:G-31, partial S:G-12/Q:G-12; SD25,SJ34; ID-01; A4-CR-1 | AS-16,24,25,26..30 |
 | **FR-007 / R-07** | V2 revised | Demonstrate distinct, reliably interpretable return-leg window, ETA and delay communication via usable-estimate (FR-017) and honest delivery timing (FR-018), without claiming real-world prediction accuracy. | A3-G07 SoftGoal; S:G-14, partial Q:G-6; SJ14,18,34; RQ-01/02 | AS-01,05,06,18,21 |
 | **FR-008 / R-08** | V1 | Use preferred-channel mock communication for accepted changes and preserve sent/delivered/acknowledged/unreachable outcomes and retry attempts. | A3-G08; S:G-22/24; SF21,25,36 | AS-09..12,23 |
 
@@ -298,6 +375,24 @@ or added by the V2 overlay (V2 wording governs over the superseded V1 paragraph)
   control after success; aria-disabled state prevents duplicate actions. Next
   keyboard navigation remains logical; a persistent live region announces the
   result. *(G06 constrains G03/G08; SD25/SJ34; ID-01; AS-24)*
+- **FR-020 / A4-QR-01** *(A4-CR-1 new — draft-aware, low-effort concurrent
+  editing)*: When another same-origin tab changes the shared demo data during an
+  unsaved dispatch pickup-information edit, the dispatcher MUST be able to inspect
+  the latest saved ETA and status alongside their own draft ETA and status, without
+  re-entering or losing the draft. The review MUST distinguish the two sources,
+  including an unavailable ETA, and identify that the saved version changed.
+  After inspection the dispatcher MUST explicitly choose the retained draft or the
+  latest saved values, and MUST be able to save only against a saved version they
+  reviewed. Inspection and preview MUST NOT change the trip, create a notice or
+  discard the original draft. Before final save the dispatcher MUST be able to
+  leave the comparison/preview and recover the original draft without re-entry.
+  A further peer update MUST invalidate the reviewed version and require a fresh
+  review; it MUST never enable a silent stale overwrite. The draft's acceptance
+  checkbox is retained during inspection; it is not a stored peer acceptance fact
+  and MUST NOT be invented for adopted latest values. A whole-form choice is
+  sufficient. Per-field merging, autosave, persistent draft storage, production
+  concurrency and real message delivery are out of scope. *(G05 shared data, G02
+  current ETA, G06 accessible operation; Frank, A4-CR-1; AS-15,26..30; AC-1..3)*
 
 Nothing in this specification adds real providers, GPS prediction, automatic
 rescheduling, accounts or finance integrations.
@@ -315,6 +410,11 @@ rescheduling, accounts or finance integrations.
 - **Demo session**: fictional rider, channel preference, simulated clock, revision,
   selected scenario and the above records. View role is a demonstration selector,
   not a security or authorization boundary.
+- **Dispatch editor draft and review** *(A4-CR-1; per-tab UI state, not shared
+  business data, not persisted)*: the leg, the original draft ETA/status/acceptance,
+  the saved revision the draft was started from, the latest saved revision being
+  reviewed, and the dispatcher's current candidate choice (none / keep draft /
+  latest saved) bound to the revision it was made against.
 
 ## Success Criteria *(mandatory)*
 
@@ -346,6 +446,124 @@ rescheduling, accounts or finance integrations.
   claims remain explicitly limited. Verified at the V2 release; not re-run by
   later living-spec revisions, which make no deployment.
 
+### A4 acceptance criteria for A4-QR-01 / FR-020 (A4-CR-1)
+
+These criteria are adopted as supplied. "Target" is the intended result;
+"Minimum acceptable" is the lowest passing result. Neither is relaxed here.
+
+**Shared conditions, fixtures and counting rules**
+
+- Actor: a dispatcher using the existing fictional demo. Two tabs in one browser
+  profile and origin, with shared/durable mode confirmed in the visible footer.
+  Separate devices are not a valid concurrency fixture.
+- Start each row from the unchanged reset fixture (V2 `normal`). Use Chrome at a
+  browser-reported 1280×900 CSS-pixel desktop context when available; record actual
+  dimensions. No network latency claim is made. The dataset has the original two
+  trip legs and only the notices generated by the row.
+- In tab A, select Dispatch view and the stated leg, then enter the draft without
+  saving. Tab B starts from the same reset state, selects Dispatch view and the same
+  leg, and saves the peer ETA/status with its acceptance checkbox unchecked. Wait
+  until tab A visibly reports the change before measuring the review task.
+- Empty ETA means unavailable, not zero or a fabricated time. Outbound's original
+  window is 09:00–09:20; Return's is 17:00–17:30. The demo clock is 08:45 in the
+  reset fixture.
+- A **decision activation** is a click or equivalent Enter/Space activation that
+  opens review, chooses a candidate or saves. Setup, scrolling and Tab navigation
+  are not counted. Count from the first visible changed-data warning to the final
+  successful choice/save. Re-entry is recorded separately: manually restoring an
+  ETA, status or checkbox after inspection is re-entry.
+- Run every fixture. Repeat the F1 and F5 review paths keyboard-only. Record the
+  actual route and any unavailable step. If a required review action does not
+  exist, report task unavailable/fail; never record an invented zero-action
+  completion or a human completion time.
+
+| Fixture | Leg | Draft ETA | Draft status | Draft acceptance | Peer ETA | Peer status |
+| --- | --- | --- | --- | --- | --- | --- |
+| F1 | Outbound | 09:15 | en-route | false | 09:18 | en-route |
+| F2 | Return | 17:25 | en-route | true | 17:40 | en-route |
+| F3 | Return | 17:25 | en-route | false | unavailable | scheduled |
+| F4 | Return | 17:20 | scheduled | false | 17:15 | en-route |
+| F5 | Return | unavailable | en-route | true | 17:20 | en-route |
+
+**AC-1 — Correct, non-destructive comparison** *(AS-26; FR-020, FR-006)*
+
+- *Measured*: the dispatch editor's review task after a peer update, F1–F5. Four
+  facts must be distinguishable and correct: draft ETA, draft status, latest saved
+  ETA, latest saved status. The latest values are identified as saved/current, not
+  inferred from an immutable historical notice. The original draft includes its
+  acceptance checkbox.
+- *How*: manual browser walkthrough with captured field values/screenshots, or a UI
+  test exercising the same controls. Record the three draft values and the saved
+  revision before inspection. Open the review if needed, read the four facts, leave
+  without saving, and compare draft, visible saved revision and communication count
+  with their pre-inspection values. Repeat F1/F5 with Tab, Shift+Tab, Enter and
+  Space only.
+- *Target*: 5/5 fixtures expose 4/4 facts immediately after the warning, with
+  **0 additional review-opening activations**, **0 changed/lost draft fields**,
+  **0 saved-state writes** and **0 new notices** from inspection.
+- *Minimum acceptable*: the same 5/5 correctness and zero-loss/zero-write results,
+  with **at most 1 review-opening activation**. All review controls keyboard
+  reachable and named; focus stays on a meaningful control, never the document body.
+- *Boundary*: preserve stale-write rejection and the immutable original window;
+  keyboard accessibility; the existing rider display, timestamp meanings and
+  notification history. No comparison may assert driver acceptance, arrival or
+  rider understanding that is not recorded.
+
+**AC-2 — Keep the draft without re-entry or stale overwrite** *(AS-27, AS-30)*
+
+- *Measured*: completion of the existing save task using the retained draft after
+  reviewing the latest saved information, F1–F5: task success, decision
+  activations, manual re-entry, final ETA/status, duplicate events, saved revisions.
+- *How*: from each fixture's warning, inspect, explicitly keep the original draft
+  and save. Read back the saved ETA/status through a fresh peer view. Confirm the
+  original window is unchanged and normal no-op/notice rules remain in force. Record
+  the actual activation sequence. **Race check**: repeat F2 and have B save 17:50
+  after A opens review but before A saves; A's attempted old-review save must be
+  rejected with the candidate retained and a fresh-review opportunity. Only an
+  explicit re-review may allow a subsequent save.
+- *Target*: **5/5 successful keep-draft tasks**, **0 re-entered fields**, **at most
+  2 decision activations** per ordinary fixture. Race check: **0 writes using an
+  unreviewed revision**, **0 lost draft fields**, **0 fabricated/duplicate notices**.
+- *Minimum acceptable*: the same correctness, zero re-entry and integrity results,
+  with **at most 3 decision activations** per ordinary fixture. The race check must
+  still block every obsolete reviewed version. Race/re-review steps are recorded
+  separately and not compared with the ordinary-path limit.
+- *Boundary*: keep the store's revision protection and the meaning of the acceptance
+  checkbox. ETA validation, unknown values, terminal states, immutable windows and
+  event generation (FR-010..012) remain unchanged. Keyboard operation remains
+  possible; no automatic reschedule, real send or transport action is introduced.
+
+**AC-3 — Inspect/adopt latest values while preserving the original choice**
+*(AS-28, AS-29)*
+
+- *Measured*: inspecting and previewing the latest saved ETA/status, returning to
+  the original draft before final save, then explicitly adopting the latest values
+  if desired: draft recoverability, candidate correctness, required activations,
+  unintended writes.
+- *How*: for every fixture, open review and preview the latest values. Before
+  saving, return/cancel and check that the original draft ETA/status/acceptance are
+  recoverable exactly without typing. Then repeat the fixture, choose latest and
+  explicitly finish the ordinary adoption path. Confirm the selected ETA/status
+  match B's saved values. Do not infer peer driver acceptance; any new assertion of
+  acceptance needs an explicit operator action. Capture saved revision and notice
+  count before inspection and after the final action. Repeat F1/F5 keyboard-only.
+- *Target*: **5/5 reversible inspections**, **0 re-entered original draft fields**,
+  **0 writes or notices before final decision**, **at most 2 activations** for the
+  ordinary adopt-latest path.
+- *Minimum acceptable*: the same reversible/correct/zero-loss behavior, with **at
+  most 3 activations** for the ordinary adopt-latest path. The separate
+  cancel-and-return exploration is not counted as a shortest-path adoption attempt.
+  A candidate matching the current record must preserve the existing no-op behavior
+  rather than manufacture another update.
+- *Boundary*: preserve data integrity, truthful notification history, explicit
+  driver acceptance and the existing contact workflow. Choosing a preview does not
+  approve a new schedule or change either trip leg. New controls keep a logical
+  keyboard order and perceivable completion/error feedback.
+
+- **SC-A4-01**: AC-1, AC-2 (including the race check) and AC-3 each reach at least
+  their minimum acceptable result on all five fixtures, with any unmet target
+  reported as such; SC-005 (zero silent overwrites) and SC-V2-03 continue to hold.
+
 ## Assumptions
 
 ### Prototype working decisions, not new stakeholder confirmation
@@ -362,6 +580,12 @@ rescheduling, accounts or finance integrations.
 | V2-PA-01 | Engineering interpretation, unconfirmed | Elapsed means now > ETA for a nonterminal leg. No one-/five-minute age limit is invented. A future ETA may still be stale: numeric update-age SLA, confidence and refresh ownership remain **U02/U03**, unresolved. Always retain as-of. |
 | V2-PA-02 | Engineering interpretation, unconfirmed | Recorded delivery before the window end is a minimum observable delivery-evidence indicator, **not proof the person was informed or understood**. Acknowledgement remains separate. Channel-specific receipt criteria and escalation responsibilities remain **U01/U04**. |
 | V2-PA-03 | Engineering interpretation | A missing delivery record at the deadline demands manual follow-up; it does not prove a real person did not receive something. Retry/history remain explicit mock events. |
+| A4-PA-01 | Engineering interpretation of A4-QR-01, **pending review** | The comparison appears inline with the changed-data warning, so the target of 0 review-opening activations is designed for; the ordinary keep-draft and adopt-latest paths are then choose (1) + save (1) = 2 decision activations. |
+| A4-PA-02 | Engineering interpretation, **pending review** | "Reviewed version" = the saved revision displayed in the comparison when the dispatcher made the choice. A later peer revision clears the choice (AS-30). Re-making the choice against the new revision is the "explicit re-review"; no separate re-open step is required. |
+| A4-PA-03 | Engineering interpretation, **pending review** | "Leave the comparison" = return to the draft candidate or simply not choosing; the comparison stays visible while the editor is stale so the decision remains available. The original draft is held separately from the form fields, so previews never overwrite it. |
+| A4-PA-04 | Engineering interpretation, **pending review** | Adopting latest values unchecks the acceptance checkbox; returning to the draft restores the draft's own checkbox value. |
+| A4-PA-05 | Engineering scope decision, **pending review** | CR-1 covers only the dispatch pickup-information editor. The contact, demo-clock and channel forms keep the existing refresh prompt (AS-15, AS-25). |
+| A4-PA-06 | Engineering interpretation, **pending review** | The existing destructive "Refresh this form" control is not offered for a stale pickup-information draft; "Use latest saved" + save (or no-op) is its non-destructive replacement. |
 
 ### Dependencies and conflict/overlap decisions
 
@@ -382,7 +606,9 @@ fabricated.
 
 No new booking, automatic reassignment, actual positioning/traffic ETA, physical
 pickup guarantee, finance reporting, production access control, real SMS/phone/email,
-or sanctions. Other team members' original transcripts remain unverified; their
+or sanctions. For A4-CR-1: no per-field merge, autosave, persistent or shared draft
+storage, automatic overwrite, production concurrency or real message delivery.
+Frank's change request is used as supplied; no new interview or approval is claimed. Other team members' original transcripts remain unverified; their
 unique numeric rules are not promoted to stakeholder facts. Mock fixtures demonstrate
 behavior rather than validate actual arrival accuracy. Learning Log authorship is
 excluded from AI assistance by the assignment.
