@@ -171,3 +171,46 @@ export function noticeTitle(notice) {
   return { elapsed: 'Your arrival estimate needs an update', delay: 'Your pickup is delayed', recovery: 'Your estimate is back within the window', unavailable: 'Your arrival estimate is unavailable', change: 'Your pickup information has changed' }[notice.kind];
 }
 export const channelLabel = channel => ({ sms: 'SMS', phone: 'Phone', email: 'Email' }[channel]);
+
+/*
+ * A4-CR-1 / FR-020: per-tab dispatch draft review. Pure UI-state helpers. They never
+ * read or write DemoState; integrity comes from saving at the reviewed revision, which
+ * the store's revision guard rejects once a newer peer revision exists.
+ * Draft values use form strings: { eta: 'HH:MM' | '', status, acceptedChange }.
+ */
+export const editorValues = trip => ({ eta: timeInput(trip.eta), status: trip.status, acceptedChange: false });
+export const startDraft = (values, revision, base = null) => (
+  { revision, base: base && { eta: base.eta, status: base.status }, original: { ...values }, choice: null, choiceRevision: null, candidate: null }
+);
+/** Edits go to the latest-values preview while it is chosen; otherwise to the dispatcher's own draft. */
+export function editDraft(draft, values) {
+  return draft.choice === 'latest' ? { ...draft, candidate: { ...values } } : { ...draft, original: { ...values } };
+}
+/** Whole-form choice bound to the saved revision displayed when it was made. Adopted values never assert acceptance. */
+export function chooseCandidate(draft, choice, trip, revision) {
+  if (choice === 'keep') return { ...draft, choice, choiceRevision: revision, candidate: null };
+  if (choice === 'latest') return { ...draft, choice, choiceRevision: revision, candidate: editorValues(trip) };
+  return fail('Choose your draft or the latest saved values.');
+}
+function draftMinutes(value) {
+  try { return { eta: parseTime(value), invalid: false }; } catch { return { eta: null, invalid: true }; }
+}
+export function draftReview(draft, trip, revision) {
+  const parsed = draftMinutes(draft.original.eta);
+  const latestInput = timeInput(trip.eta);
+  return {
+    stale: draft.revision !== revision, savedFrom: draft.revision, latestRevision: revision,
+    draft: { eta: parsed.eta, etaInvalid: parsed.invalid, etaText: draft.original.eta, status: draft.original.status, acceptedChange: draft.original.acceptedChange },
+    latest: { eta: trip.eta, status: trip.status },
+    etaDiffers: draft.original.eta !== latestInput, statusDiffers: draft.original.status !== trip.status,
+    legChanged: draft.base ? draft.base.eta !== latestInput || draft.base.status !== trip.status : true,
+    choice: draft.choice, choiceCurrent: draft.choice !== null && draft.choiceRevision === revision,
+    formValues: draft.choice === 'latest' ? draft.candidate : draft.original
+  };
+}
+/** null = blocked (stale with no choice). An outdated choice keeps its old revision so the store rejects it. */
+export function submission(draft, revision) {
+  if (draft.revision === revision) return { values: draft.original, revision };
+  if (draft.choice === null) return null;
+  return { values: draft.choice === 'latest' ? draft.candidate : draft.original, revision: draft.choiceRevision };
+}

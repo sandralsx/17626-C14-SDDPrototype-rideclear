@@ -30,10 +30,10 @@ the stable acknowledgement control (FR-017..019) behave as in V2.
 | Helper | Contract |
 | --- | --- |
 | `editorValues(trip)` | `{eta: timeInput(trip.eta), status, acceptedChange: false}` |
-| `startDraft(values, revision)` | New draft with `original = values`, no choice |
+| `startDraft(values, revision, base)` | New draft with `original = values`, no choice; `base` = this leg's saved ETA/status when the draft started (used for `legChanged`) |
 | `editDraft(draft, values)` | Edits go to `candidate` when the choice is `'latest'`; otherwise to `original`. Never both. |
 | `chooseCandidate(draft, choice, trip, revision)` | `'keep'` → choice keep at `revision`; `'latest'` → `candidate = editorValues(trip)`, at `revision`. `original` untouched. |
-| `draftReview(draft, trip, revision)` | `{stale, draft:{eta,status,acceptedChange}, latest:{eta,status}, etaChanged, statusChanged, choice, choiceCurrent, formValues}`. ETAs are minutes or null, and null displays "Estimate unavailable". `etaChanged`/`statusChanged` compare the draft with the latest saved values. |
+| `draftReview(draft, trip, revision)` | `{stale, savedFrom, latestRevision, draft:{eta,etaInvalid,etaText,status,acceptedChange}, latest:{eta,status}, etaDiffers, statusDiffers, legChanged, choice, choiceCurrent, formValues}`. ETAs are minutes or null, and null displays "Estimate unavailable". `etaDiffers`/`statusDiffers` compare the draft with the latest saved values (shown as a "Different" tag). `legChanged` compares the latest saved values with `base`. |
 | `submission(draft, revision)` | Not stale → `{values: original, revision: draft.revision}`. Stale with no choice → `null` (UI must block). Stale with a choice → `{values: formValues, revision: choiceRevision}`, even if outdated, so the store rejects it. |
 
 ## UI contract for the stale pickup editor
@@ -54,4 +54,7 @@ the stable acknowledgement control (FR-017..019) behave as in V2.
   moves to `#review-keep` (the first choice button), never to the body.
 - The destructive refresh control is not rendered for the pickup editor. Contact,
   clock and channel forms keep "Refresh this form".
-- Focus capture/restore by element id continues across re-renders (peer updates, choices).
+- Focus capture/restore by element id continues across re-renders (peer updates,
+  choices). If a focused `review-*` control disappears because the save succeeded,
+  focus falls back to `#save-trip`. This was added after the walkthrough found focus
+  dropping to the body.

@@ -16,23 +16,23 @@ Format: `[ID] [P?] [Story] Description`
 
 ## Phase 2: Tests first (US8)
 
-- [ ] A4-T04 [US8] `tests/a4-draft-review.test.js`: helper contract (original never overwritten by a preview; acceptance cleared for latest and restored for keep; null ETA preserved; no-choice submission blocked; outdated choice submits its old revision)
-- [ ] A4-T05 [US8] Same file: F1–F5 keep-draft and adopt-latest outcomes through the real store with two store instances (final ETA/status, revision, notice count; adopt-latest is a no-op; immutable window)
-- [ ] A4-T06 [US8] Same file: F2 race. B saves 17:50 after A chooses → A's save is rejected with STALE, no write, draft kept; a fresh choice then saves
-- [ ] A4-T07 Run the suite and confirm the new tests fail before the implementation
+- [x] A4-T04 [US8] `tests/a4-draft-review.test.js`: helper contract (original never overwritten by a preview; acceptance cleared for latest and restored for keep; null ETA preserved; no-choice submission blocked; outdated choice submits its old revision)
+- [x] A4-T05 [US8] Same file: F1–F5 keep-draft and adopt-latest outcomes through the real store with two store instances (final ETA/status, revision, notice count; adopt-latest is a no-op; immutable window)
+- [x] A4-T06 [US8] Same file: F2 race. B saves 17:50 after A chooses → A's save is rejected with STALE, no write, draft kept; a fresh choice then saves
+- [x] A4-T07 Run the suite and confirm the new tests fail before the implementation
 
 ## Phase 3: Implementation (US8)
 
-- [ ] A4-T08 [US8] `frontend/domain.js`: draft-review helpers per contract (pure, UI state only)
-- [ ] A4-T09 [US8] `frontend/app.js`: draft object, comparison region, choice buttons, save gating, no-op/STALE feedback and focus; remove the destructive refresh for the pickup editor only
-- [ ] A4-T10 [P] [US8] `frontend/styles.css`: comparison table and pressed choice state with existing tokens
+- [x] A4-T08 [US8] `frontend/domain.js`: draft-review helpers per contract (pure, UI state only)
+- [x] A4-T09 [US8] `frontend/app.js`: draft object, comparison region, choice buttons, save gating, no-op/STALE feedback and focus; remove the destructive refresh for the pickup editor only
+- [x] A4-T10 [P] [US8] `frontend/styles.css`: comparison table and pressed choice state with existing tokens
 
 ## Phase 4: Verification and documentation
 
-- [ ] A4-T11 `node --test` (all suites), `node --check` on frontend modules, `node scripts/build.mjs`
-- [ ] A4-T12 Browser walkthrough in two same-origin tabs: F1–F5 keep/adopt/reversibility, F2 race, F1/F5 keyboard-only. Record actual activations, values, revisions, notice counts and viewport in `docs/verification-a4/`
-- [ ] A4-T13 Update still-active docs (README stage line, implementation map pointer, change register) to point to the current spec; leave historical V1/V2 evidence untouched
-- [ ] A4-T14 Stage and commit (no push)
+- [x] A4-T11 `node --test` (all suites), `node --check` on frontend modules, `node scripts/build.mjs`
+- [x] A4-T12 Browser walkthrough in two same-origin tabs: F1–F5 keep/adopt/reversibility, F2 race, F1/F5 keyboard-only. Record actual activations, values, revisions, notice counts and viewport in `docs/verification-a4/` — done; one focus defect found and fixed (see docs/verification-a4)
+- [x] A4-T13 Update still-active docs to point to the current spec: README. `docs/implementation-map.md` (V1) and `docs/v2-requirements-change-register.md` are version-specific historical records, so they were left unchanged; the CR-1 trace lives in the spec (FR-020) and `docs/verification-a4/`. Historical V1/V2 evidence untouched
+- [x] A4-T14 Stage and commit (no push)
 
 ## Dependencies
 

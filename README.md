@@ -1,6 +1,8 @@
 # RideClear — 17-626 Assignment3
 
-**Current stage: Step5 technical work complete — Prototype V2.** Scope: Trip Status, ETA and Delay Communication, based on the three team HW2 models and checked Shuxin HW1 interview evidence. The GitHub repository remains private; both fictional demo pages are public.
+**A4 living-spec update (branch `a4-living-liushuxin`):** the single authoritative spec is now [specs/current/spec.md](specs/current/spec.md). It consolidates V1 and V2 and adds A4-CR-1, draft-aware concurrent editing in the dispatch pickup editor (FR-020). Its plan and tasks are in [specs/current/](specs/current/), the agent's engineering checks in [docs/verification-a4/](docs/verification-a4/README.md), and the index of historical specs in [specs/README.md](specs/README.md). Not deployed; the V1/V2 URLs below are unchanged. The sections below describe the A3 V2 release and are kept as history.
+
+**A3 stage (historical): Step5 technical work complete — Prototype V2.** Scope: Trip Status, ETA and Delay Communication, based on the three team HW2 models and checked Shuxin HW1 interview evidence. The GitHub repository remains private; both fictional demo pages are public.
 
 ## Required deliverable navigation
 
