@@ -9,8 +9,10 @@ they disagree with this file, this file governs. See `specs/README.md` for the
 consolidation record.
 
 **Branch**: `a4-living-liushuxin` · **Consolidated**: 2026-11-24 · **Revised**:
-2026-11-24 for A4-CR-1 (draft-aware concurrent editing). **Revision status: draft
-pending human specification review; not yet approved for planning.**
+2026-11-24 for A4-CR-1 (draft-aware concurrent editing). **Revision status: the
+human reviewer approved this specification diff (commit `43ab95b`) for planning in
+chat on 2026-11-24.** This is review approval of the spec text, including
+A4-PA-01..06; it is not stakeholder confirmation.
 
 **Input**: A3 goal model (`docs/goal-model.md`, A3-G01..08, R-01..08, D01..12),
 V2 model overlay (`docs/goal-model-v2.md`), Step 4 findings RQ-01, RQ-02, ID-01

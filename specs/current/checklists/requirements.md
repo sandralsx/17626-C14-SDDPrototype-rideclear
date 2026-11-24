@@ -30,7 +30,7 @@
 
 - [x] All functional requirements have clear acceptance criteria
 - [x] User scenarios cover primary flows (compare, keep, preview/return, adopt, race)
-- [ ] Ready for planning — **blocked on human review of the spec diff** (living-spec gate)
+- [x] Ready for planning — human reviewer approved the spec diff (`43ab95b`) in chat, 2026-11-24
 
 ## Notes
 
