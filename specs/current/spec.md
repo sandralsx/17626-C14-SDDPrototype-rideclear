@@ -582,12 +582,20 @@ These criteria are adopted as supplied. "Target" is the intended result;
 | V2-PA-01 | Engineering interpretation, unconfirmed | Elapsed means now > ETA for a nonterminal leg. No one-/five-minute age limit is invented. A future ETA may still be stale: numeric update-age SLA, confidence and refresh ownership remain **U02/U03**, unresolved. Always retain as-of. |
 | V2-PA-02 | Engineering interpretation, unconfirmed | Recorded delivery before the window end is a minimum observable delivery-evidence indicator, **not proof the person was informed or understood**. Acknowledgement remains separate. Channel-specific receipt criteria and escalation responsibilities remain **U01/U04**. |
 | V2-PA-03 | Engineering interpretation | A missing delivery record at the deadline demands manual follow-up; it does not prove a real person did not receive something. Retry/history remain explicit mock events. |
-| A4-PA-01 | Engineering interpretation of A4-QR-01, **pending review** | The comparison appears inline with the changed-data warning, so the target of 0 review-opening activations is designed for; the ordinary keep-draft and adopt-latest paths are then choose (1) + save (1) = 2 decision activations. |
-| A4-PA-02 | Engineering interpretation, **pending review** | "Reviewed version" = the saved revision displayed in the comparison when the dispatcher made the choice. A later peer revision clears the choice (AS-30). Re-making the choice against the new revision is the "explicit re-review"; no separate re-open step is required. |
-| A4-PA-03 | Engineering interpretation, **pending review** | "Leave the comparison" = return to the draft candidate or simply not choosing; the comparison stays visible while the editor is stale so the decision remains available. The original draft is held separately from the form fields, so previews never overwrite it. |
-| A4-PA-04 | Engineering interpretation, **pending review** | Adopting latest values unchecks the acceptance checkbox; returning to the draft restores the draft's own checkbox value. |
-| A4-PA-05 | Engineering scope decision, **pending review** | CR-1 covers only the dispatch pickup-information editor. The contact, demo-clock and channel forms keep the existing refresh prompt (AS-15, AS-25). |
-| A4-PA-06 | Engineering interpretation, **pending review** | The existing destructive "Refresh this form" control is not offered for a stale pickup-information draft; "Use latest saved" + save (or no-op) is its non-destructive replacement. |
+| A4-PA-01 | Engineering interpretation of A4-QR-01; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | The comparison appears inline with the changed-data warning, so the target of 0 review-opening activations is designed for; the ordinary keep-draft and adopt-latest paths are then choose (1) + save (1) = 2 decision activations. |
+| A4-PA-02 | Engineering interpretation; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | "Reviewed version" = the saved revision displayed in the comparison when the dispatcher made the choice. A later peer revision clears the choice (AS-30). Re-making the choice against the new revision is the "explicit re-review"; no separate re-open step is required. |
+| A4-PA-03 | Engineering interpretation; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | "Leave the comparison" = return to the draft candidate or simply not choosing; the comparison stays visible while the editor is stale so the decision remains available. The original draft is held separately from the form fields, so previews never overwrite it. |
+| A4-PA-04 | Engineering interpretation; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | Adopting latest values unchecks the acceptance checkbox; returning to the draft restores the draft's own checkbox value. |
+| A4-PA-05 | Engineering scope decision; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | CR-1 covers only the dispatch pickup-information editor. The contact, demo-clock and channel forms keep the existing refresh prompt (AS-15, AS-25). |
+| A4-PA-06 | Engineering interpretation; human-reviewed engineering assumption (approved with spec diff `43ab95b`), not stakeholder-confirmed | The existing destructive "Refresh this form" control is not offered for a stale pickup-information draft; "Use latest saved" + save (or no-op) is its non-destructive replacement. |
+
+**Review status of A4-PA-01..06.** The human reviewer approved them together with
+the whole CR-1 specification diff (`43ab95b`), in chat on 2026-11-24, by replying
+"Approved, continue" after they were listed for review. There was no separate
+item-by-item discussion and no change was requested. This is human review of
+engineering assumptions. It is **not** stakeholder confirmation: no consultation of
+Frank or other stakeholders about these interpretations is recorded, and none of them
+is stakeholder testimony.
 
 ### Dependencies and conflict/overlap decisions
 

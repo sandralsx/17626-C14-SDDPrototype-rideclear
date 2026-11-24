@@ -22,7 +22,15 @@ chat) → `b714877` plan/tasks → implementation commit (this document's commit
 
 Node used: `C:\Software\nodejs\node.exe` **v20.16.0**. The default `node` on PATH is
 v14.21.3 (too old). `package.json` declares ≥22; the bundled 24.22.1 mentioned in the
-README is not present. Node ≥22 itself was therefore **not** exercised.
+README is not present. Node ≥22 itself was therefore **not** exercised by this agent.
+
+**Additional technical re-check by Codex (separate tool, not this agent).** The human
+reported in chat on 2026-11-24 that Codex re-ran the existing tests with **Node
+24.22.3** and that **all 34 passed**. This agent did not perform or observe that run.
+The human did not perform it personally either. No output log of it is stored in this
+repository. It is recorded here as a reported supplementary check. It does not
+replace the Node 20.16.0 results above, and it is not part of the human's Step 5
+independent checks, which remain to be done.
 
 The new tests use two store instances sharing one storage to stand in for two tabs.
 They cover: the helper contract; F1–F5 keep-draft and adopt-latest outcomes (final
@@ -136,7 +144,9 @@ px, `scrollWidth` 1265 ≤ `innerWidth` 1280.
 
 ## Not verified / limitations
 
-- No stock Chrome, no Node ≥22, no 375 px or 200% zoom check, no screen reader.
+- No stock Chrome, no 375 px or 200% zoom check, no screen reader. This agent ran no
+  Node ≥22 test; Codex's reported Node 24.22.3 run (above) is the only ≥22 data point.
+- The human's Step 5 independent checks have not been done yet.
 - Pointer-path activations other than F1 were programmatic clicks on the real
   controls, not physical mouse input.
 - Drafts are lost on reload (out of scope by FR-020).

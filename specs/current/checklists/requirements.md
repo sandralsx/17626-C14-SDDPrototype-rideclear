@@ -15,8 +15,8 @@
 
 ## Requirement Completeness
 
-- [x] No [NEEDS CLARIFICATION] markers remain (open interpretations are listed as
-  A4-PA-01..06, pending human review)
+- [x] No [NEEDS CLARIFICATION] markers remain (interpretations are listed as
+  A4-PA-01..06; human-reviewed with spec diff `43ab95b`, not stakeholder-confirmed)
 - [x] Requirements are testable and unambiguous (FR-020 ↔ AS-26..30 ↔ AC-1..3)
 - [x] Success criteria are measurable (activation counts, 5/5 fixtures, zero writes/notices)
 - [ ] Success criteria are technology-agnostic — AC-1..3 name Chrome and 1280×900 as
