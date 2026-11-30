@@ -1,0 +1,15 @@
+{
+  "draft": {
+    "accepted": true,
+    "eta": "17:25",
+    "status": "en-route"
+  },
+  "editor": "RETURN TRIP\n\nUpdate pickup information\n\nOriginal window 5:00 PM – 5:30 PM stays fixed.\n\nThe demo data changed. Review fresh values before saving.\nRefresh this form\nEstimated arrival · Eastern\nLeave blank if no estimate is available.\nVehicle status\nScheduled\nOn the way\nVehicle arrived\nTrip completed\nDriver accepted this pickup-information change (simulated)\n\nA predicted delay triggers its own notice, even without driver acceptance.\n\nSave pickup update\nSend change notice\nDemo service time · Eastern\nMove forward to test when a delay is identified.\nSet demo time\nRider's preferred channel\nSMS (simulated)\nPhone (simulated)\nEmail (simulated)\nSave channel preference",
+  "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+  "revision": "Same-browser shared demo · revision 1",
+  "viewport": {
+    "dpr": 1,
+    "height": 900,
+    "width": 1280
+  }
+}

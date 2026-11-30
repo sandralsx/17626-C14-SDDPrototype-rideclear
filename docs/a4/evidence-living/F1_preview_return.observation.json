@@ -1,0 +1,36 @@
+{
+  "fixture": "F1",
+  "path": "Preview latest then return to original draft, without saving",
+  "date": "2026-11-28",
+  "source": "Two user-provided screenshots visually interpreted by Codex; no browser actions by Codex",
+  "screenshots": [
+    "F1_A_preview_latest_84e310fd.png",
+    "F1_A_return_to_draft_cf4d8f67.png"
+  ],
+  "observed": {
+    "originalDraftEta": "09:15",
+    "latestSavedEta": "09:18",
+    "previewFormEta": "09:18",
+    "previewSelectedChoice": "Use latest saved values",
+    "previewLatestRevision": 7,
+    "previewNotices": 0,
+    "returnedFormEta": "09:15",
+    "returnedFormStatus": "On the way",
+    "returnedAcceptance": "Unchecked",
+    "returnedSelectedChoice": "Keep my draft",
+    "returnedLatestRevision": 7,
+    "returnedNotices": 0,
+    "originalWindow": "09:00-09:20"
+  },
+  "pending": [
+    "Independent ordinary adopt-latest run with action count and revision comparison",
+    "Keyboard repetition and remaining fixtures"
+  ],
+  "assessment": "F1 preview/return restores the original draft as shown in the two screenshots, with revision 7 and zero notices in both. Human confirms no field re-entry. The ordinary adopt-latest completion and keyboard repetitions remain pending.",
+  "humanConfirmation": {
+    "date": "2026-11-28",
+    "verbatim": "还有几个测试啊。我没有手动都是按照你说的做的",
+    "interpretation": "In context, confirms no manual field re-entry while following the instructed preview-and-return steps",
+    "fieldReentry": 0
+  }
+}

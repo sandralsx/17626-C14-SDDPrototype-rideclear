@@ -1,3 +1,24 @@
+# RideClear — Assignment 4: Shuxin Liu / Living spec
+
+This branch contains Shuxin Liu's completed Living-spec implementation and evaluation, together with the shared analysis needed for team comparison.
+
+| Material | Link |
+| --- | --- |
+| Change-request analysis and confirmed group decision | [analysis.md](docs/a4/analysis.md) |
+| Shared quality requirement and V2 baseline | [quality-requirement.md](docs/a4/quality-requirement.md) · [baseline evidence](docs/a4/baseline-evidence/README.md) |
+| A4 goal model | [goal-model-a4.md](docs/a4/goal-model-a4.md) |
+| Current Living specification | [spec.md](specs/current/spec.md) |
+| Plan and tasks | [plan.md](specs/current/plan.md) · [tasks.md](specs/current/tasks.md) |
+| Evaluation, screenshots and five-question probe | [evidence-living.md](docs/a4/evidence-living.md) |
+| Original Claude Code session logs | [session-logs-living](docs/a4/session-logs-living/README.md) |
+| Development verification | [verification-a4](docs/verification-a4/README.md) |
+
+The implementation remains commit `6b2e2e5`; the evaluation/shared-document snapshot comes from group-repository commit `95771ca`. The `docs/a4` review copy was added only after this member's implementation and fresh-session probe had finished. It was absent from the isolated implementation working folder during those sessions. The original implementation commits are preserved in this branch's history.
+
+The canonical group-analysis/evidence files remain on the group repository's default branch. This additional branch copy makes all of this member's completed material accessible together for teammate review. It does not mark the group comparison, selected Prototype V3 deployment, updated group RTM or A4 Learning Log complete.
+
+---
+
 # RideClear — 17-626 Assignment3
 
 **A4 living-spec update (branch `a4-living-liushuxin`):** the single authoritative spec is now [specs/current/spec.md](specs/current/spec.md). It consolidates V1 and V2 and adds A4-CR-1, draft-aware concurrent editing in the dispatch pickup editor (FR-020). Its plan and tasks are in [specs/current/](specs/current/), the agent's engineering checks in [docs/verification-a4/](docs/verification-a4/README.md), and the index of historical specs in [specs/README.md](specs/README.md). Not deployed; the V1/V2 URLs below are unchanged. The sections below describe the A3 V2 release and are kept as history.

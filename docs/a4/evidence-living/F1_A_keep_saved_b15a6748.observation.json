@@ -1,0 +1,40 @@
+{
+  "fixture": "F1",
+  "path": "keep draft",
+  "date": "2026-11-28",
+  "source": "User-provided A screenshot plus explicit user report of B readback; Codex did not operate the browser",
+  "screenshot": "F1_A_keep_saved_b15a6748.png",
+  "userReport": "B已经变了9:15",
+  "observed": {
+    "aEta": "09:15",
+    "aStatus": "On the way",
+    "aAcceptance": "Unchecked",
+    "aComparisonVisible": false,
+    "communicationCount": 0,
+    "originalWindow": "09:00-09:20",
+    "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+    "bEta": "09:15 (user-reported)",
+    "savedRevision": 5
+  },
+  "pending": [
+    "F1 reversible preview and independent adopt-latest run",
+    "F1 keyboard repetition",
+    "Other fixtures and race check",
+    "Browser and viewport metadata"
+  ],
+  "assessment": "F1 pointer comparison and keep-draft path meet recorded targets: zero review-opening activations; two decision activations; zero re-entry; saved revision 4 to 5; A and B ETA 09:15; status On the way; zero notices; unchanged 09:00-09:20 window. Results are based on user screenshots, explicit confirmations and reported console readback. This is not an overall pass for AC-1/2/3 across all fixtures or keyboard paths.",
+  "humanConfirmation": {
+    "date": "2026-11-28",
+    "verbatim": "1是 2是 3我不知道你说的是什么",
+    "comparisonOpenedAutomatically": true,
+    "reviewOpeningActivations": 0,
+    "keepDraftDecisionActivations": 2,
+    "fieldReentry": 0,
+    "savedRevision": 5
+  },
+  "revisionReadback": {
+    "method": "Human executed a read-only browser-console query of session-status",
+    "reportedText": "Same-browser shared demo · revision 5",
+    "date": "2026-11-28"
+  }
+}

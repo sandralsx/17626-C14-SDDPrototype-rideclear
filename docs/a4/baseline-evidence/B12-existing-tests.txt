@@ -1,0 +1,33 @@
+✔ fixtures keep distinct immutable outbound/return schedule and valid service-day time (3.4595ms)
+✔ ETA equality, ahead, unknown and terminal status are truthful (0.4814ms)
+✔ update is pure, preserves windows, rejects invalid status/time and no-op duplicate (3.4368ms)
+✔ early delay notice snapshots ETA/window and starts sent only (0.4314ms)
+✔ at-end and late discovery never fabricate early notice (0.4502ms)
+✔ changed delayed ETA, recovery, unknown and historical snapshots remain distinct (0.463ms)
+✔ terminal trip changes do not create delay notices; clock alone creates none (0.3005ms)
+✔ driver acceptance gates change notice but not predicted delay (0.3646ms)
+✔ delivery then explicit acknowledgement; invalid transitions rejected (0.6748ms)
+✔ unreachable and retry preserve history and do not reschedule; channel affects future attempt (0.629ms)
+✔ contact validates 1-500 trimmed characters and preserves trip/snapshot on review (0.936ms)
+✔ fixture scenarios are deterministic and distinguish late/unknown return states (2.026ms)
+✔ durable state reloads and a stale editor cannot overwrite a newer revision (4.0079ms)
+✔ serialized same-revision concurrent writes cannot both succeed (0.6491ms)
+✔ no-op does not bump revision; reset cannot restore a stale revision (0.3924ms)
+✔ unavailable storage or locks is explicitly temporary, not cross-tab durable (0.5958ms)
+✔ failed durable write leaves saved data unchanged and labels temporary state (0.5209ms)
+✔ FR-017 elapsed estimates warn without inventing arrival, history or new input time (4.2309ms)
+✔ FR-017 exact ETA, unknown and terminal statuses retain distinct meanings (0.4389ms)
+✔ FR-010 revised: a changed elapsed ETA never issues a recovery notice (0.8383ms)
+✔ FR-018 early discovery plus late delivery cannot imply early recorded delivery (0.7857ms)
+✔ FR-018 strict-before deadline distinguishes pending, no evidence and exact-end delivery (0.5043ms)
+✔ FR-018 early delivery remains early after later acknowledgement; sent is not delivery (0.5686ms)
+✔ FR-018 retry preserves unreachable evidence while using current preference (0.4955ms)
+✔ V2 comparison fixtures reproduce elapsed and late-delivery evidence deterministically (0.466ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.1743

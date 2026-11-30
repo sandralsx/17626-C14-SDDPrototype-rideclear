@@ -1,0 +1,77 @@
+这次只读不写，没有修改任何文件。下面的答案都以当前权威规格 [specs/current/spec.md](specs/current/spec.md) 为主要依据，下文简称"规格"。
+
+---
+
+### 1. 目标是什么？由哪个文件规定？
+
+规定目标的是规格里的 **FR-020 / A4-QR-01**（[spec.md:380-397](specs/current/spec.md:380)）、User Story 8 和 AS-26..30（[spec.md:206-256](specs/current/spec.md:206)），以及量化验收标准 AC-1..AC-3（[spec.md:451-563](specs/current/spec.md:451)）。
+
+- **保留草稿**：另一个同源标签页改了数据时，调度员必须"不重新输入、不丢失草稿"。查看比较或预览最新值，都不能丢掉原始草稿。最终保存前，必须能不打字就恢复原始的 ETA、状态和接受勾选框（AS-28）。验收要求是：改动或丢失的草稿字段为 0，重新输入的字段为 0。
+- **比较最新值**：草稿和"最新已保存"的 ETA、状态要并排显示，并标明各自来源（"Your unsaved draft" / "Latest saved"）。要注明已保存的版本变了。ETA 不可用时显示 "Estimate unavailable"（AS-26）。查看比较本身不写数据、不产生通知。
+- **减少操作次数**（AC-1..3）：
+  - 打开比较：目标是在警告出现时直接显示，额外点击为 0 次；最低可接受 1 次。
+  - 保留草稿、采用最新值这两条普通路径：目标 ≤2 次决定性操作，最低可接受 ≤3 次。
+  - A4-PA-01（[spec.md:585](specs/current/spec.md:585)）把这条落实为"选择（1 次）+ 保存（1 次）= 2 次"。
+
+### 2. 为什么选这些目标？接受了哪些取舍？
+
+**原因**（User Story 8，[spec.md:208-217](specs/current/spec.md:208)）：
+- 来自调度员 Frank 的变更请求 A4-CR-1：现有表单只警告"有人改了行程"，却没法比较。
+- 结果是调度员要么丢掉正确的更新，要么提交过时的值，乘客在运营中断时就会拿到错误的接车时间。
+- 这项改动是在现有防过期写入保护（FR-005）的基础上扩展，不是改成自动覆盖。
+
+**设计取舍**（[research.md](specs/current/research.md)、[plan.md](specs/current/plan.md)）：
+- 比较直接显示在表单里，不用对话框：这样能做到 0 次打开操作，也不会把焦点困在对话框里。
+- 用两个整表单选择按钮（带 aria-pressed），不用单选组：每次 Enter/Space 恰好算一次操作，Tab 顺序也可预测。
+- 不做逐字段合并。
+- 不新增存储代码：完整性直接复用 store 的 `expectedRevision` 版本保护。
+- 采用最新值时取消接受勾选，因为对方标签页的"司机已接受"不是存储下来的事实，不能编造。
+
+**接受的限制与排除项**：
+- 草稿只保存在当前标签页，刷新或关闭标签页可能丢失（[spec.md:308](specs/current/spec.md:308)、plan "Complexity Tracking"）。
+- 不做自动保存、持久或共享的草稿存储、生产级并发、真实消息发送（[spec.md:395](specs/current/spec.md:395)、[spec.md:619](specs/current/spec.md:619)）。
+- 只覆盖调度接车信息编辑器；联系表单、演示时钟表单和渠道表单保持原样（A4-PA-05）。
+- 现有破坏性的 "Refresh this form" 按钮在这个编辑器里被移除（A4-PA-06）。
+- A4-PA-01..06 只是经人工评审的工程假设，不是相关方确认（[spec.md:592-598](specs/current/spec.md:592)）。
+
+### 3. 今后修改时必须保持不变的行为
+
+规格里有明确依据的：
+- **不能静默覆盖过期数据**：保存只能针对调度员看过的版本。在调度员看过之后，如果另一个标签页又保存出新版本（N+1），之前的选择就失效，保存被拒；草稿和已选值都保留，必须重新选择（FR-005、FR-020、AS-30、SC-005）。
+- **查看和预览不写数据**：不改行程、不产生通知、不丢弃原始草稿（FR-020、AS-26、AS-28）。
+- **必须显式选择**：没选就保存时，在界面上拦截并提示错误，不提交（contract：[ui-and-state.md:50-51](specs/current/contracts/ui-and-state.md:50)）。
+- **不编造接受状态**：采用最新值时勾选框取消，要重新声明接受必须手动勾选（AS-28、AS-29）。
+- **现有领域规则不变**：校验、无变化不保存（no-op）、终态、原始时间窗不可变、事件优先级、通知历史真实（AS-27；AC-2 和 AC-3 的 "Boundary" 段落）。采用的值和当前记录相同时必须是 no-op，不能凭空制造一次更新。
+- **键盘可访问**：控件可达且有名称，Tab 顺序合理；焦点始终落在有意义的控件上，绝不落到 body（FR-006、AC-1）。contract 规定：被拒后焦点移到 `#review-keep`；保存成功后回落到 `#save-trip`（[ui-and-state.md:52-60](specs/current/contracts/ui-and-state.md:52)）。
+- **其他表单不受影响**：联系、时钟、渠道三个表单保留刷新提示（AS-15、A4-PA-05）。
+
+### 4. 这次修改后仍然适用的旧规则
+
+- 规格开头（[spec.md:1-9](specs/current/spec.md:1)）和 [specs/README.md](specs/README.md) 说明：V1 的 FR-001..016、AS-01..17，以及 V2 的 FR-017..019、AS-18..25，都已合并进当前规格并继续有效。
+- 与本功能直接相关、仍然有效的：
+  - **FR-005**：同一演示会话内共享版本号，拒绝过期写入。
+  - **AS-15**：多标签页读到同一版本，过期编辑器不能覆盖新数据；只有调度接车编辑器这部分被 CR-1 改了。
+  - **AS-25**：同源更新时保留联系草稿和焦点，过期提交被拒。
+  - **AS-17**：重新加载后状态还在；有临时模式提示。
+  - **FR-010..012**：事件优先级和通知规则。
+  - **SC-005**、**SC-V2-03**：SC-A4-01 明确要求这两条继续成立（[spec.md:565-567](specs/current/spec.md:565)）。
+  - **FR-006 / FR-019**：可访问性和焦点保持。
+- [research.md](specs/current/research.md) 还写明，V1/V2 的研究决策仍然有效，例如纯函数命令加版本保护的持久化。
+- 唯一被替换的旧规则：V1 AS-15 里"过期编辑器收到刷新提示"这一条，对调度接车编辑器不再适用。
+
+### 5. 有没有文件对预期行为存在冲突？
+
+**当前有效的文件之间没有发现冲突。** 规格、plan、research、data-model、contract、quickstart、tasks 和 [docs/verification-a4/README.md](docs/verification-a4/README.md) 彼此一致。代码 [frontend/app.js](frontend/app.js) 也只在联系、时钟、渠道表单上调用 `staleHint`（刷新按钮），接车编辑器用的是 `draftComparison`。
+
+**以下历史文件的文字与当前规格冲突**。它们说过期编辑器应该"先刷新再保存"，而刷新会丢掉草稿：
+- [specs/001-trip-status/spec.md:125](specs/001-trip-status/spec.md:125)（V1 AS-15："receives a refresh prompt"）
+- [specs/001-trip-status/quickstart.md:28](specs/001-trip-status/quickstart.md:28)（"A stale editor must refresh before writing"）
+- [specs/001-trip-status/input-brief.md:16](specs/001-trip-status/input-brief.md:16)（"reject and refresh it"）
+- [specs/002-truthful-updates/quickstart.md:5](specs/002-truthful-updates/quickstart.md:5)（"explicitly refresh stale forms before a new intended save"）
+- [docs/evaluation-v1/test-execution.md:62](docs/evaluation-v1/test-execution.md:62)（"refresh it before a new intended save"）
+
+这些冲突在文档层面已有处理：当前规格开头和 [specs/README.md](specs/README.md) 都写明，V1/V2 目录属于历史记录，不再编辑；与当前规格不一致时，以当前规格为准。
+
+**需要留意的相关点（不算直接冲突）**：
+- [docs/traceability-v2.md:13](docs/traceability-v2.md:13) 说 FR-005 "draft/focus preserved"，但 V2 的调度编辑器实际上会通过刷新丢弃草稿。[specs/README.md:49-51](specs/README.md:49) 把这一点列为歧义 3，正是 CR-1 要补的缺口。
+- [docs/implementation-map.md](docs/implementation-map.md) 和 [docs/v2-requirements-change-register.md](docs/v2-requirements-change-register.md) 没有提到 FR-020。tasks A4-T13 说明这两个是有意保留的版本专属历史记录，属于缺漏而不是矛盾。

@@ -1,0 +1,4 @@
+Human-reported console readback, 2026-11-28
+Query: document.getElementById('session-status').textContent
+Reported result: Same-browser shared demo · revision 5
+Recorded by Codex from the user message; not an independent automated browser read.

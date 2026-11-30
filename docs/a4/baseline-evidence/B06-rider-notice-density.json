@@ -1,0 +1,6 @@
+{
+  "noticeWords": 81,
+  "notices": "Trip updates\n1\nDelivered\nIdentified 4:50 PM\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery recorded at or after window end · follow-up needed. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · simulated channel\nDelivered · not yet acknowledged\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered 5:35 PM\nAcknowledged not recorded\nUnreachable not recorded\nAcknowledge this update",
+  "revision": "Same-browser shared demo · revision 13",
+  "trip": "RETURN PICKUP\n\nYour pickup details\nRC-105\nPickup\nRiverside Community Center\nDestination\nMaple Street home\nOriginal scheduled pickup window\n5:00 PM – 5:30 PM\nLatest estimated arrival\n5:45 PM\nPickup delayed\n\nLater than your original pickup window. See the latest notice below.\n\nVehicle\nAccessible van 18\nVehicle status\nOn the way\n\nEstimate updated at 4:50 PM · Eastern\nBoth the estimate and the service time are simulated."
+}

@@ -1,0 +1,12 @@
+{
+  "normalDpr": 2,
+  "after": {
+    "clientWidth": 1265,
+    "dpr": 2,
+    "innerHeight": 575,
+    "innerWidth": 1280,
+    "scrollWidth": 1265,
+    "visualScale": 1
+  },
+  "requestedZoom": "200%; must verify actual effect"
+}

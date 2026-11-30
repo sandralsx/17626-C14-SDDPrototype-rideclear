@@ -1,0 +1,31 @@
+{
+  "fixture": "F1",
+  "date": "2026-11-28",
+  "source": "User-provided screenshot, visually interpreted by Codex; no browser actions performed by Codex",
+  "screenshot": "F1_A_comparison_b4e623f2.png",
+  "observed": {
+    "leg": "Outbound",
+    "draftEta": "09:15",
+    "draftStatus": "On the way",
+    "draftAcceptance": "Not checked",
+    "latestEta": "09:18",
+    "latestStatus": "On the way",
+    "latestAcceptance": "Not part of the saved record",
+    "revisionMessage": "Saved revision changed from 3 to 4",
+    "latestRevision": 4,
+    "communicationCount": 0,
+    "originalWindow": "09:00-09:20",
+    "choice": "No choice yet",
+    "editableEta": "09:15",
+    "editableStatus": "On the way",
+    "editableAcceptance": "Unchecked"
+  },
+  "pending": [
+    "Human confirmation of zero review-opening activations",
+    "Keep-draft save and peer-view readback",
+    "Preview and return, then separate adopt-latest run",
+    "Keyboard repetition",
+    "Other fixtures and race check"
+  ],
+  "assessment": "Comparison facts and retained draft visible; full AC-1/2/3 are not yet marked passed"
+}

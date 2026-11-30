@@ -1,0 +1,11 @@
+{
+  "rider": {
+    "focus": "ack-N1",
+    "notices": "Trip updates\n1\nAcknowledged\nIdentified 4:50 PM\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery recorded at or after window end · follow-up needed. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · simulated channel\nAcknowledged\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered 5:35 PM\nAcknowledged 5:35 PM\nUnreachable not recorded\nUpdate acknowledged",
+    "revision": "Same-browser shared demo · revision 14"
+  },
+  "dispatch": {
+    "communication": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nacknowledged\n\nIdentified 4:50 PM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery recorded at or after window end · follow-up needed. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered 5:35 PM\nAcknowledged 5:35 PM\nUnreachable not recorded",
+    "revision": "Same-browser shared demo · revision 14"
+  }
+}

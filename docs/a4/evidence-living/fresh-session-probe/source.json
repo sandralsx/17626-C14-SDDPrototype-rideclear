@@ -1,0 +1,31 @@
+{
+  "source_type": "student-supplied pasted fresh-session answer",
+  "original_attachment_name": "已粘贴的文本.txt",
+  "preserved_response": "response.txt",
+  "sha256": "ec05058ad2bd921d9b3f0b6f6c342cc040753873e3e842ec870379efcc4207a3",
+  "byte_count": 10740,
+  "implementation_commit": "6b2e2e51d278727241110493c1dfc93259032580",
+  "verbatim_preserved": true,
+  "model_and_effort": {
+    "actual_model": "claude-opus-5-5",
+    "effort": "medium",
+    "matches_group_agreement": "confirmed by student"
+  },
+  "raw_claude_session_logs": "../../session-logs-living/6e533fe9-448d-42b3-8cd9-3710f82a1afa.jsonl",
+  "judgments": [
+    "correct",
+    "partially correct",
+    "correct",
+    "correct",
+    "correct"
+  ],
+  "corrective_reprompt_before_recording": false,
+  "spec_or_code_modified_for_probe_review": false,
+  "matched_assistant_message": {
+    "session_log": "6e533fe9-448d-42b3-8cd9-3710f82a1afa.jsonl",
+    "message_uuid": "3ec0f717-bcab-467b-8d83-7f00263cd39e",
+    "timestamp_utc": "2026-11-29T02:30:04.049Z"
+  },
+  "presentation_sequence": "Original Chinese answer, then user-requested English wording; no supplied correction or expected answer.",
+  "initial_chinese_answer": "initial-response-zh.txt"
+}

@@ -5,3 +5,5 @@ sources/** -text
 frontend/** text eol=lf
 tests/** text eol=lf
 scripts/** text eol=lf
+docs/a4/session-logs-living/*.jsonl -text
+docs/a4/evidence-living/fresh-session-probe/*.txt -text

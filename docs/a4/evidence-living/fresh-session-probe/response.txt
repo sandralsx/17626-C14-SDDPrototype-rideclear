@@ -1,0 +1,78 @@
+This was a read-only check, and no files were modified. Unless a different file is named, every answer below is based on the current authoritative specification, [specs/current/spec.md](specs/current/spec.md), which I call "the spec."
+
+---
+
+### 1. What are the goals, and which file defines them?
+
+The goals are defined by **FR-020 / A4-QR-01** in the spec ([spec.md:380-397](specs/current/spec.md:380)). They are elaborated by User Story 8 and acceptance scenarios AS-26 through AS-30 ([spec.md:206-256](specs/current/spec.md:206)). The measurable acceptance criteria AC-1 through AC-3 make them testable ([spec.md:451-563](specs/current/spec.md:451)).
+
+- **Preserving the draft.** Another same-origin tab may change the shared data while a dispatcher is editing. The dispatcher must then be able to continue without re-entering or losing the unsaved draft. Neither inspecting the comparison nor previewing the latest values may discard the original draft. Before the final save, the dispatcher must be able to recover the exact original ETA, status, and acceptance checkbox without typing (AS-28). The acceptance targets are zero changed or lost draft fields and zero re-entered fields.
+- **Comparing with the latest values.** The draft ETA and status must appear side by side with the latest saved ETA and status. Each column must be labeled by its source, "Your unsaved draft" or "Latest saved," and the view must state that the saved version has changed. An unavailable ETA must read "Estimate unavailable" (AS-26). Viewing the comparison must not write any data or create any notice.
+- **Reducing the number of actions.** AC-1 through AC-3 set the following limits:
+  - The comparison should appear together with the changed-data warning, so that opening it takes zero extra activations. At most one opening activation is the minimum acceptable result.
+  - The ordinary keep-draft path and the ordinary adopt-latest path should each take at most two decision activations. At most three is the minimum acceptable result.
+  - Assumption A4-PA-01 ([spec.md:585](specs/current/spec.md:585)) turns this into one design: one activation to choose plus one activation to save, for two in total.
+
+### 2. Why were these goals chosen, and what trade-offs were accepted?
+
+**Rationale.** The goals come from change request A4-CR-1, submitted by Frank, a dispatcher (User Story 8, [spec.md:208-217](specs/current/spec.md:208)). The existing form warned him that someone else had changed the trip, but it gave him no way to compare the new values with what he had been typing. As a result, a dispatcher would either throw away a correct update or resubmit an outdated one. The rider would then receive a wrong pickup time during a disruption, which is when wrong information does the most harm. The spec says the change extends the existing stale-write guard (FR-005) rather than replacing it with automatic overwriting.
+
+**Design trade-offs.** These choices are recorded in [research.md](specs/current/research.md) and [plan.md](specs/current/plan.md):
+- An inline comparison was chosen over a review dialog. This meets the target of zero opening activations, avoids trapping focus, and keeps the draft fields in place.
+- Two whole-form native buttons with `aria-pressed` were chosen over a radio group. Each Enter or Space press then counts as exactly one decision activation, and the Tab order stays predictable.
+- Per-field merging was deliberately left out.
+- No new store code was added. Integrity relies on the store's existing `expectedRevision` guard.
+- When the dispatcher adopts the latest values, the acceptance checkbox is cleared. The peer tab's driver acceptance is not a stored fact, so it must not be invented.
+
+**Accepted limitations and exclusions.**
+- The draft exists only in the current tab, so reloading or closing the tab may lose it ([spec.md:308](specs/current/spec.md:308), and the "Complexity Tracking" section of the plan).
+- Autosave, persistent or shared draft storage, production-grade concurrency, and real message delivery are all out of scope ([spec.md:395](specs/current/spec.md:395), [spec.md:619](specs/current/spec.md:619)).
+- Only the dispatch pickup-information editor is covered. The contact form, the demo-clock form, and the channel form keep their existing behavior (A4-PA-05).
+- The existing destructive "Refresh this form" control was removed from the pickup editor (A4-PA-06).
+- Assumptions A4-PA-01 through A4-PA-06 are engineering assumptions approved by a human reviewer. They are not stakeholder confirmation ([spec.md:592-598](specs/current/spec.md:592)).
+
+### 3. Which behaviors must stay unchanged in future modifications?
+
+Each behavior below is explicitly required by the repository's documents:
+
+- **No silent stale overwrite.** A save may only target a saved revision that the dispatcher has reviewed. Suppose another tab saves a newer revision (N+1) after the dispatcher has reviewed revision N and made a choice. The earlier choice must then become invalid and the save must be rejected. The draft and the chosen candidate must both be kept, and a fresh choice must be required (FR-005, FR-020, AS-30, SC-005).
+- **Inspection and preview never write.** Inspecting the comparison or previewing the latest values must not change the trip, create a notice, or discard the original draft (FR-020, AS-26, AS-28).
+- **An explicit choice is required.** If the dispatcher tries to save without choosing, the interface must block the save, show an error, and commit nothing ([ui-and-state.md:50-51](specs/current/contracts/ui-and-state.md:50)).
+- **Driver acceptance is never invented.** Adopting the latest values clears the acceptance checkbox, and any new assertion of driver acceptance requires the dispatcher to check it explicitly (AS-28, AS-29).
+- **Existing domain rules stay in force.** Validation, no-op handling, terminal states, the immutable original window, event priority, and truthful notification history must all remain unchanged (AS-27, and the "Boundary" paragraphs of AC-2 and AC-3). If the adopted values match the current record, saving must be a no-op rather than a manufactured update.
+- **Keyboard accessibility is preserved.** The review controls must stay reachable, named, and in a logical Tab order, and focus must always land on a meaningful control, never on the document body (FR-006, AC-1). The contract adds two specific rules. After a stale rejection, focus moves to `#review-keep`. After a successful save, focus falls back to `#save-trip` ([ui-and-state.md:52-60](specs/current/contracts/ui-and-state.md:52)).
+- **The other forms are unaffected.** The contact, demo-clock, and channel forms keep their refresh prompt (AS-15, A4-PA-05).
+
+### 4. Which older rules about this feature still apply after this change?
+
+The spec's header ([spec.md:1-9](specs/current/spec.md:1)) and [specs/README.md](specs/README.md) both state that the older rules were merged into the current spec and remain in force. This covers V1's FR-001 through FR-016 and AS-01 through AS-17, and V2's FR-017 through FR-019 and AS-18 through AS-25.
+
+The following older rules bear directly on this feature and still apply:
+- **FR-005** requires shared revisions within one demo session and rejects stale writes.
+- **AS-15** requires all same-origin tabs to read the same revision and forbids a stale editor from overwriting newer data. CR-1 changed only how this works for the dispatch pickup editor.
+- **AS-25** requires a same-origin update to preserve an active contact draft and its focus, and requires a stale submission to be rejected.
+- **AS-17** requires demo state to survive a reload and requires a warning when the app is in temporary mode.
+- **FR-010 through FR-012** govern event priority and notification rules.
+- **SC-005** and **SC-V2-03** must continue to hold, as SC-A4-01 explicitly requires ([spec.md:565-567](specs/current/spec.md:565)).
+- **FR-006** and **FR-019** govern accessibility and focus preservation.
+
+In addition, [research.md](specs/current/research.md) states that the V1 and V2 research decisions remain in force. One example is the use of pure domain commands with revision-guarded persistence.
+
+Only one older rule was replaced. V1's AS-15 said that a stale editor receives a refresh prompt, and that rule no longer applies to the dispatch pickup editor.
+
+### 5. Do any files conflict about the expected behavior of this feature?
+
+**I found no conflicts among the currently active files.** The spec, plan, research notes, data model, contract, quickstart, task list, and [docs/verification-a4/README.md](docs/verification-a4/README.md) are consistent with one another. The code in [frontend/app.js](frontend/app.js) also matches them. It calls `staleHint`, which renders the refresh button, only for the contact, clock, and channel forms. The pickup editor uses `draftComparison` instead.
+
+**Several historical files contain wording that conflicts with the current spec.** Each says that a stale editor should be refreshed before saving, and refreshing discards the draft:
+- [specs/001-trip-status/spec.md:125](specs/001-trip-status/spec.md:125), V1 AS-15: "receives a refresh prompt."
+- [specs/001-trip-status/quickstart.md:28](specs/001-trip-status/quickstart.md:28): "A stale editor must refresh before writing."
+- [specs/001-trip-status/input-brief.md:16](specs/001-trip-status/input-brief.md:16): "reject and refresh it."
+- [specs/002-truthful-updates/quickstart.md:5](specs/002-truthful-updates/quickstart.md:5): "explicitly refresh stale forms before a new intended save."
+- [docs/evaluation-v1/test-execution.md:62](docs/evaluation-v1/test-execution.md:62): "refresh it before a new intended save."
+
+The documents already settle these conflicts. The spec's header and [specs/README.md](specs/README.md) both state that the V1 and V2 directories are historical records that are not edited. Where they disagree with the current spec, the current spec governs.
+
+**Two related points are worth noting, although neither is a direct conflict.**
+- [docs/traceability-v2.md:13](docs/traceability-v2.md:13) says that FR-005 keeps the "draft/focus preserved." In V2, however, the dispatch editor's refresh control actually discarded the draft. [specs/README.md:49-51](specs/README.md:49) lists this as ambiguity 3, which is exactly the gap that CR-1 fills.
+- [docs/implementation-map.md](docs/implementation-map.md) and [docs/v2-requirements-change-register.md](docs/v2-requirements-change-register.md) do not mention FR-020. Task A4-T13 explains that both files were intentionally kept as version-specific historical records, so this is an omission rather than a contradiction.

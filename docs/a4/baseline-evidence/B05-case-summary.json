@@ -1,0 +1,57 @@
+[
+  {
+    "case": "F1-within-window",
+    "draftPreserved": true,
+    "staleWriteRejected": true,
+    "refreshLostDraft": true,
+    "actions": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ]
+  },
+  {
+    "case": "F2-delay",
+    "draftPreserved": true,
+    "staleWriteRejected": true,
+    "refreshLostDraft": true,
+    "actions": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ]
+  },
+  {
+    "case": "F3-current-unknown",
+    "draftPreserved": true,
+    "staleWriteRejected": true,
+    "refreshLostDraft": true,
+    "actions": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ]
+  },
+  {
+    "case": "F4-status-change",
+    "draftPreserved": true,
+    "staleWriteRejected": true,
+    "refreshLostDraft": true,
+    "actions": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ]
+  },
+  {
+    "case": "F5-draft-unknown",
+    "draftPreserved": true,
+    "staleWriteRejected": true,
+    "refreshLostDraft": true,
+    "actions": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "release": "v2",
+  "peeled_commit": "fd85ce812870ec0e42b17a56b736d172e74a9967",
+  "files": [
+    {
+      "file": "frontend/app.js",
+      "sha256": "703610897c8a063d4490e6e66488775f2b37588c91d967f103f5f1578b45d89d",
+      "matches_current_working_copy": true
+    },
+    {
+      "file": "frontend/domain.js",
+      "sha256": "10bb8c0af160f57cd34839c87cb9f00f6660a55678b293d49146f2e0f1a9141b",
+      "matches_current_working_copy": true
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "d4c6f0cb05a8f0583a1ce854c1f4469e7974563b73606ac44d55209706fc4f79",
+      "matches_current_working_copy": true
+    },
+    {
+      "file": "frontend/store.js",
+      "sha256": "c618eaed5eaa7c285d89d5ae588dec3ae663294d76b9911a74cc004371af83f5",
+      "matches_current_working_copy": true
+    },
+    {
+      "file": "frontend/styles.css",
+      "sha256": "671421103123110b95c9364fd208f400fae4104938ebff053f6997d2b8c42be1",
+      "matches_current_working_copy": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "format": "A4 quality-goal overlay, 1.0",
+  "date": "2026-11-23",
+  "extends": "../goal-model-v2.json",
+  "provenance": "C14 A4 change request packet; AI-assisted analysis with group-confirmed discussion, CR-1 selection and shared criteria",
+  "selected_request": "A4-CR-1",
+  "softgoals": [
+    {
+      "id": "A4-SG-01",
+      "label": "Low-effort, draft-aware dispatch decisions",
+      "request": "A4-CR-1",
+      "supports": [
+        "A3-G05",
+        "A3-G02"
+      ],
+      "constrained_by": [
+        "A3-G06",
+        "stale-write protection"
+      ],
+      "status": "selected",
+      "refined_by": [
+        "A4-QR-01",
+        "AC-1",
+        "AC-2",
+        "AC-3"
+      ]
+    },
+    {
+      "id": "A4-SG-02",
+      "label": "Low-effort interpretation of rider updates",
+      "request": "A4-CR-2",
+      "supports": [
+        "A3-G02",
+        "A3-G03",
+        "A3-G04",
+        "A3-G07"
+      ],
+      "status": "retained/deferred"
+    },
+    {
+      "id": "A4-SG-03",
+      "label": "Reflow and accessible action discovery",
+      "request": "A4-CR-3",
+      "refines": [
+        "A3-G06"
+      ],
+      "status": "retained; narrow cases pass, actual 200% zoom unverified"
+    },
+    {
+      "id": "A4-SG-04",
+      "label": "Safe interpretation of acknowledgement evidence",
+      "request": "A4-CR-4",
+      "supports": [
+        "A3-G03",
+        "A3-G08"
+      ],
+      "status": "retained; operational clarification needed"
+    }
+  ],
+  "conflicts": [
+    {
+      "between": [
+        "A4-SG-02",
+        "A4-SG-04"
+      ],
+      "type": "potential/design-dependent",
+      "reason": "Cosmetic brevity or extra confirmation may trade cognitive effort against truthful assurance.",
+      "priority": "Retain safety-relevant meaning and event distinctions; no goal is deleted."
+    }
+  ],
+  "reinforcements": [
+    [
+      "A4-SG-02",
+      "A4-SG-03"
+    ],
+    [
+      "A4-SG-03",
+      "A4-SG-04"
+    ]
+  ],
+  "preserves_prior_models": true,
+  "stakeholder_approval_claimed": false,
+  "group_consensus_claimed": true,
+  "group_discussion_status": "confirmed",
+  "selection_status": "CR-1 selected and confirmed by the group"
+}

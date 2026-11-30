@@ -1,0 +1,32 @@
+{
+  "clientWidth": 1265,
+  "controls": [
+    {
+      "id": "ack-N1",
+      "left": 869,
+      "right": 1211,
+      "width": 342
+    },
+    {
+      "id": "contact-message",
+      "left": 869,
+      "right": 1211,
+      "width": 342
+    },
+    {
+      "id": "contact-submit",
+      "left": 869,
+      "right": 1211,
+      "width": 342
+    }
+  ],
+  "horizontalOverflow": 0,
+  "offenders": [],
+  "scrollWidth": 1265,
+  "viewport": {
+    "dpr": 1,
+    "innerHeight": 900,
+    "innerWidth": 1280,
+    "visualScale": 1
+  }
+}
