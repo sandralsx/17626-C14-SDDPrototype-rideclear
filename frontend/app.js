@@ -1,5 +1,6 @@
 import { createStore } from './store.js';
 import { formatTime, timeInput, parseTime, windowLabel, tripCondition, noticeTitle, channelLabel, noticeTiming } from './domain.js';
+import { createDraft, editDraft, needsReview, comparison, keepDraft, adoptLatest, restoreOriginal } from './review.js';
 
 const store = createStore();
 let state = store.read();
@@ -36,6 +37,23 @@ function restoreFocus(saved) {
 function staleHint(key) {
   const draft = drafts.get(key);
   return draft && draft.revision !== state.revision ? `<div class="stale-hint">The demo data changed. Review fresh values before saving.<br><button type="button" data-refresh="${key}">Refresh this form</button></div>` : '';
+}
+/** A4-CR-1 (specs/003 FR-020..025): the pickup editor compares a stale draft with the latest saved record instead of offering only a discarding refresh. */
+function etaText(value) {
+  if (value === '') return 'Estimate unavailable';
+  try { return formatTime(parseTime(value)); } catch { return escape(value); }
+}
+function editorReview(trip, key) {
+  const draft = drafts.get(key);
+  if (!draft) return '';
+  const restore = draft.original ? '<button type="button" id="review-restore" data-review-action="restore">Restore my original draft</button>' : '';
+  if (!needsReview(draft, state.revision)) {
+    if (!draft.choice) return '';
+    return `<div class="review-banner" id="review-banner" role="note"><strong>${draft.choice === 'draft' ? 'Keeping your draft' : 'Previewing the latest saved values'}</strong> · reviewed against saved revision ${draft.revision}. Not saved yet.${draft.choice === 'latest' ? ' Driver acceptance is not carried over; check it only if the driver accepted.' : ''}<div class="button-row">${restore}</div></div>`;
+  }
+  const c = comparison(draft, trip, state.revision);
+  const tag = changed => changed ? `<span class="changed-tag">${c.reviewedBefore ? 'Changed since you reviewed' : 'Changed since you started'}</span>` : '<span class="small">Unchanged</span>';
+  return `<div class="review-panel" role="group" id="review-panel" aria-labelledby="review-heading"><h3 id="review-heading">Saved trip changed while you were editing</h3><p class="small">Nothing from this form has been saved. Compare, then choose which values to continue with.</p><table class="review-table"><caption>Your unsaved draft compared with the latest saved ${trip.direction.toLowerCase()} trip</caption><thead><tr><th scope="col">Field</th><th scope="col">Your unsaved draft</th><th scope="col">Latest saved · revision ${c.saved.revision}, updated ${formatTime(c.saved.updatedAt)}</th></tr></thead><tbody><tr><th scope="row">Estimated arrival</th><td data-testid="draft-eta">${etaText(c.draft.eta)}</td><td data-testid="saved-eta">${etaText(c.saved.eta)} ${tag(c.changed.eta)}</td></tr><tr><th scope="row">Vehicle status</th><td data-testid="draft-status">${statusLabel(c.draft.status)}</td><td data-testid="saved-status">${statusLabel(c.saved.status)} ${tag(c.changed.status)}</td></tr><tr><th scope="row">Driver acceptance</th><td>${c.draft.acceptedChange ? 'Checked by you' : 'Not checked'}</td><td>Not stored with the trip</td></tr></tbody></table><div class="button-row"><button type="button" id="review-keep" data-review-action="keep">Keep my draft</button><button type="button" id="review-latest" data-review-action="latest">Use latest saved values</button>${restore}</div></div>`;
 }
 
 function renderLegs() {
@@ -87,7 +105,7 @@ function dispatchEditor(trip) {
   const key = keyFor('editor'); const draft = drafts.get(key);
   const values = draft?.values ?? { eta: timeInput(trip.eta), status: trip.status, acceptedChange: false };
   const clockDraft = drafts.get('clock'); const channelDraft = drafts.get('channel');
-  return `<section class="card" aria-labelledby="edit-heading"><p class="eyebrow">${trip.direction.toUpperCase()} TRIP</p><h2 id="edit-heading">Update pickup information</h2><p class="small">Original window <strong>${windowLabel(trip)}</strong> stays fixed.</p><form id="trip-form" data-draft="${key}" data-revision="${draft?.revision ?? state.revision}" novalidate>${staleHint(key)}<div class="field"><label for="edit-eta">Estimated arrival · Eastern</label><input type="time" id="edit-eta" name="eta" value="${escape(values.eta)}" aria-describedby="eta-hint trip-error"><small id="eta-hint">Leave blank if no estimate is available.</small></div><div class="field"><label for="edit-status">Vehicle status</label><select id="edit-status" name="status">${['scheduled','en-route','arrived','completed'].map(s => `<option value="${s}" ${values.status === s ? 'selected' : ''}>${statusLabel(s)}</option>`).join('')}</select></div><label class="check-row" for="driver-accepted"><input type="checkbox" id="driver-accepted" name="acceptedChange" ${values.acceptedChange ? 'checked' : ''}><span>Driver accepted this pickup-information change <span class="small">(simulated)</span></span></label><p class="small">A predicted delay triggers its own notice, even without driver acceptance.</p><div id="trip-error" class="field-error"></div><div class="button-row"><button id="save-trip" class="primary" type="submit">Save pickup update</button><button id="send-change" type="button" data-change ${viewRevision()}>Send change notice</button></div></form><hr class="subtle-rule"><form id="clock-form" data-draft="clock" data-revision="${clockDraft?.revision ?? state.revision}" novalidate>${staleHint('clock')}<div class="field"><label for="demo-time">Demo service time · Eastern</label><input id="demo-time" name="now" type="time" value="${clockDraft?.values.now ?? timeInput(state.now)}" aria-describedby="clock-hint clock-error"><small id="clock-hint">Move forward to test when a delay is identified.</small><div id="clock-error" class="field-error"></div></div><button id="set-clock" type="submit">Set demo time</button></form><hr class="subtle-rule"><form id="channel-form" data-draft="channel" data-revision="${channelDraft?.revision ?? state.revision}">${staleHint('channel')}<div class="field"><label for="channel">Rider's preferred channel</label><select id="channel" name="channel">${['sms','phone','email'].map(c => `<option value="${c}" ${(channelDraft?.values.channel ?? state.channel) === c ? 'selected' : ''}>${channelLabel(c)} (simulated)</option>`).join('')}</select></div><button id="save-channel" type="submit">Save channel preference</button></form></section>`;
+  return `<section class="card" aria-labelledby="edit-heading"><p class="eyebrow">${trip.direction.toUpperCase()} TRIP</p><h2 id="edit-heading">Update pickup information</h2><p class="small">Original window <strong>${windowLabel(trip)}</strong> stays fixed.</p><form id="trip-form" data-draft="${key}" data-revision="${draft?.revision ?? state.revision}" novalidate>${editorReview(trip, key)}<div class="field"><label for="edit-eta">Estimated arrival · Eastern</label><input type="time" id="edit-eta" name="eta" value="${escape(values.eta)}" aria-describedby="eta-hint trip-error"><small id="eta-hint">Leave blank if no estimate is available.</small></div><div class="field"><label for="edit-status">Vehicle status</label><select id="edit-status" name="status">${['scheduled','en-route','arrived','completed'].map(s => `<option value="${s}" ${values.status === s ? 'selected' : ''}>${statusLabel(s)}</option>`).join('')}</select></div><label class="check-row" for="driver-accepted"><input type="checkbox" id="driver-accepted" name="acceptedChange" ${values.acceptedChange ? 'checked' : ''}><span>Driver accepted this pickup-information change <span class="small">(simulated)</span></span></label><p class="small">A predicted delay triggers its own notice, even without driver acceptance.</p><div id="trip-error" class="field-error"></div><div class="button-row"><button id="save-trip" class="primary" type="submit">Save pickup update</button><button id="send-change" type="button" data-change ${viewRevision()}>Send change notice</button></div></form><hr class="subtle-rule"><form id="clock-form" data-draft="clock" data-revision="${clockDraft?.revision ?? state.revision}" novalidate>${staleHint('clock')}<div class="field"><label for="demo-time">Demo service time · Eastern</label><input id="demo-time" name="now" type="time" value="${clockDraft?.values.now ?? timeInput(state.now)}" aria-describedby="clock-hint clock-error"><small id="clock-hint">Move forward to test when a delay is identified.</small><div id="clock-error" class="field-error"></div></div><button id="set-clock" type="submit">Set demo time</button></form><hr class="subtle-rule"><form id="channel-form" data-draft="channel" data-revision="${channelDraft?.revision ?? state.revision}">${staleHint('channel')}<div class="field"><label for="channel">Rider's preferred channel</label><select id="channel" name="channel">${['sms','phone','email'].map(c => `<option value="${c}" ${(channelDraft?.values.channel ?? state.channel) === c ? 'selected' : ''}>${channelLabel(c)} (simulated)</option>`).join('')}</select></div><button id="save-channel" type="submit">Save channel preference</button></form></section>`;
 }
 function dispatchCommunications() {
   const notices = state.notices.toReversed();
@@ -118,10 +136,12 @@ function render() {
 }
 store.subscribe(next => {
   state = next; render();
-  if (!busy) announce('Trip information updated in another view. Review any unsaved form before saving.');
+  if (!busy) announce(view === 'dispatch' && needsReview(drafts.get(keyFor('editor')), state.revision)
+    ? 'Trip information updated in another view. The pickup editor now shows your unsaved draft beside the latest saved values.'
+    : 'Trip information updated in another view. Review any unsaved form before saving.');
 });
 
-async function run(cmd, revision, message, { draftKey, errorId, inputId } = {}) {
+async function run(cmd, revision, message, { draftKey, errorId, inputId, noOpMessage } = {}) {
   if (busy) return;
   busy = true;
   try {
@@ -130,11 +150,15 @@ async function run(cmd, revision, message, { draftKey, errorId, inputId } = {}) 
     render();
     if (errorId && $(errorId)) $(errorId).textContent = '';
     if (inputId && $(inputId)) $(inputId).removeAttribute('aria-invalid');
-    announce(`${message}${store.mode === 'temporary' ? ' Temporary only; this change is not saved across tabs.' : ''}`);
+    const unchanged = noOpMessage && state.revision === revision;
+    announce(`${unchanged ? noOpMessage : message}${store.mode === 'temporary' && !unchanged ? ' Temporary only; this change is not saved across tabs.' : ''}`);
   } catch (error) {
     state = store.read(); render();
     if (errorId && $(errorId)) $(errorId).textContent = error.message;
-    if (inputId && $(inputId)) { $(inputId).setAttribute('aria-invalid', 'true'); $(inputId).focus(); }
+    // A stale pickup save keeps the draft and returns focus to the review choice (specs/003 AS-30).
+    const reviewChoice = error.code === 'STALE_REVISION' ? $('review-keep') : null;
+    if (reviewChoice) reviewChoice.focus();
+    else if (inputId && $(inputId)) { $(inputId).setAttribute('aria-invalid', 'true'); $(inputId).focus(); }
     announce(error.message, true);
   } finally { busy = false; }
 }
@@ -142,9 +166,31 @@ async function run(cmd, revision, message, { draftKey, errorId, inputId } = {}) 
 document.addEventListener('input', event => {
   const form = event.target.closest('form[data-draft]'); if (!form) return;
   const data = new FormData(form); const values = Object.fromEntries(data);
-  if (form.id === 'trip-form') values.acceptedChange = data.has('acceptedChange');
+  if (form.id === 'trip-form') {
+    values.acceptedChange = data.has('acceptedChange');
+    const existing = drafts.get(form.dataset.draft);
+    drafts.set(form.dataset.draft, existing ? editDraft(existing, values)
+      : createDraft(state.trips.find(t => t.id === selected), Number(form.dataset.revision), values));
+    return;
+  }
   drafts.set(form.dataset.draft, { revision: Number(form.dataset.revision), values });
 });
+function reviewAction(action) {
+  const key = keyFor('editor'); const draft = drafts.get(key);
+  const trip = state.trips.find(t => t.id === selected);
+  if (!draft) return;
+  if (action === 'keep') {
+    drafts.set(key, keepDraft(draft, trip, state.revision)); render(); $('save-trip').focus();
+    announce(`Keeping your draft, reviewed against saved revision ${state.revision}. Nothing is saved until you choose Save pickup update.`);
+  } else if (action === 'latest') {
+    drafts.set(key, adoptLatest(draft, trip, state.revision)); render(); $('save-trip').focus();
+    announce(`Latest saved values from revision ${state.revision} are in the form as a preview. Nothing is saved yet. Driver acceptance is unchecked.`);
+  } else if (action === 'restore') {
+    drafts.set(key, restoreOriginal(draft)); render();
+    ($('review-keep') ?? $('save-trip')).focus();
+    announce('Your original draft is restored without changes. Nothing has been saved.');
+  }
+}
 document.addEventListener('change', event => {
   const form = event.target.closest('form[data-draft]');
   if (form) form.dispatchEvent(new Event('input', { bubbles: true }));
@@ -153,6 +199,7 @@ document.addEventListener('click', event => {
   const button = event.target.closest('button'); if (!button || button.getAttribute('aria-disabled') === 'true') return;
   if (button.dataset.view) { view = button.dataset.view; rememberView(); render(); return; }
   if (button.dataset.leg) { selected = button.dataset.leg; rememberView(); render(); return; }
+  if (button.dataset.reviewAction) { reviewAction(button.dataset.reviewAction); return; }
   if (button.dataset.refresh) { drafts.delete(button.dataset.refresh); render(); announce('Form refreshed with the latest demo values.'); return; }
   const revision = Number(button.dataset.revision ?? state.revision);
   if (button.dataset.scenario) {
@@ -178,7 +225,12 @@ document.addEventListener('submit', event => {
     if (form.id === 'contact-form') {
       run({ type: 'contact', tripId: selected, message: data.get('message') }, revision, 'Demo request received. Dispatch can review it; your schedule has not changed.', { ...options, errorId: 'contact-error', inputId: 'contact-message' });
     } else if (form.id === 'trip-form') {
-      run({ type: 'updateTrip', tripId: selected, eta: parseTime(data.get('eta')), status: data.get('status'), acceptedChange: data.has('acceptedChange') }, revision, 'Pickup information saved. Any new notice is visible in the communication record.', { ...options, errorId: 'trip-error', inputId: 'edit-eta' });
+      if (needsReview(drafts.get(form.dataset.draft), state.revision)) {
+        const message = 'The saved trip changed. Choose Keep my draft or Use latest saved values before saving. Nothing was saved.';
+        $('trip-error').textContent = message; announce(message, true); $('review-keep')?.focus();
+        return;
+      }
+      run({ type: 'updateTrip', tripId: selected, eta: parseTime(data.get('eta')), status: data.get('status'), acceptedChange: data.has('acceptedChange') }, revision, 'Pickup information saved. Any new notice is visible in the communication record.', { ...options, errorId: 'trip-error', inputId: 'edit-eta', noOpMessage: 'These values already match the latest saved record. Nothing new was saved and no notice was created.' });
     } else if (form.id === 'clock-form') {
       run({ type: 'setClock', now: parseTime(data.get('now')) }, revision, 'Demo service time updated.', { ...options, errorId: 'clock-error', inputId: 'demo-time' });
     } else if (form.id === 'channel-form') {

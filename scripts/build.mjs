@@ -2,7 +2,7 @@ import { mkdir, copyFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
-const files = ['index.html', 'styles.css', 'domain.js', 'store.js', 'app.js'];
+const files = ['index.html', 'styles.css', 'domain.js', 'store.js', 'review.js', 'app.js'];
 await mkdir(path.join(root, 'dist'), { recursive: true });
 for (const name of files) {
   await copyFile(path.join(root, 'frontend', name), path.join(root, 'dist', name));

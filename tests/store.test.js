@@ -55,3 +55,26 @@ test('failed durable write leaves saved data unchanged and labels temporary stat
   assert.equal(storage.getItem(STORAGE_KEY), previous);
   assert.match(store.warning, /not saved|cannot save/i);
 });
+test('A4-CR-1 F2 race: a save on an obsolete reviewed revision is rejected; re-review then succeeds', async () => {
+  const { createDraft, keepDraft, needsReview } = await import('../frontend/review.js');
+  const storage = memoryStorage(); const locks = serialLocks();
+  const a = createStore({ storage, locks }); const b = createStore({ storage, locks });
+  const ret = s => s.trips.find(t => t.id === 'return');
+  const draft = createDraft(ret(a.read()), a.read().revision, { eta: '17:25', status: 'en-route', acceptedChange: true });
+  const peer = await b.commit(0, { type: 'updateTrip', tripId: 'return', eta: 1060, status: 'en-route', acceptedChange: false });
+  const kept = keepDraft(draft, ret(peer), peer.revision);
+  const racing = await b.commit(peer.revision, { type: 'updateTrip', tripId: 'return', eta: 1070, status: 'en-route', acceptedChange: false });
+  const noticesBefore = racing.notices.length;
+  await assert.rejects(a.commit(kept.revision, { type: 'updateTrip', tripId: 'return', eta: 1045, status: 'en-route', acceptedChange: true }),
+    err => err.code === 'STALE_REVISION');
+  const afterReject = JSON.parse(storage.getItem(STORAGE_KEY));
+  assert.equal(ret(afterReject).eta, 1070);
+  assert.equal(afterReject.revision, racing.revision);
+  assert.equal(afterReject.notices.length, noticesBefore);
+  assert.equal(needsReview(kept, a.read().revision), true);
+  assert.equal(kept.values.eta, '17:25');
+  const rekept = keepDraft(kept, ret(a.read()), a.read().revision);
+  const saved = await a.commit(rekept.revision, { type: 'updateTrip', tripId: 'return', eta: 1045, status: 'en-route', acceptedChange: true });
+  assert.equal(ret(saved).eta, 1045);
+  assert.equal(saved.revision, racing.revision + 1);
+});

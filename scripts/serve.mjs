@@ -5,7 +5,7 @@ import path from 'node:path';
 const root = fileURLToPath(new URL('../frontend/', import.meta.url));
 const port = Number(process.env.PORT || 4173);
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
-const allowed = new Set(['index.html', 'styles.css', 'domain.js', 'store.js', 'app.js']);
+const allowed = new Set(['index.html', 'styles.css', 'domain.js', 'store.js', 'review.js', 'app.js']);
 const server = http.createServer(async (request, response) => {
   const name = new URL(request.url, 'http://localhost').pathname.slice(1) || 'index.html';
   if (!allowed.has(name)) { response.writeHead(404); response.end('Not found'); return; }
