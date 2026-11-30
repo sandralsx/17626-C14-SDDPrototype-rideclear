@@ -1,0 +1,161 @@
+# node --test on V2 start point 3301002 (git archive), node v22.23.4, 2026-11-30T19:46:35Z
+TAP version 13
+# Subtest: fixtures keep distinct immutable outbound/return schedule and valid service-day time
+ok 1 - fixtures keep distinct immutable outbound/return schedule and valid service-day time
+  ---
+  duration_ms: 0.658209
+  type: 'test'
+  ...
+# Subtest: ETA equality, ahead, unknown and terminal status are truthful
+ok 2 - ETA equality, ahead, unknown and terminal status are truthful
+  ---
+  duration_ms: 0.107208
+  type: 'test'
+  ...
+# Subtest: update is pure, preserves windows, rejects invalid status/time and no-op duplicate
+ok 3 - update is pure, preserves windows, rejects invalid status/time and no-op duplicate
+  ---
+  duration_ms: 0.716417
+  type: 'test'
+  ...
+# Subtest: early delay notice snapshots ETA/window and starts sent only
+ok 4 - early delay notice snapshots ETA/window and starts sent only
+  ---
+  duration_ms: 0.072459
+  type: 'test'
+  ...
+# Subtest: at-end and late discovery never fabricate early notice
+ok 5 - at-end and late discovery never fabricate early notice
+  ---
+  duration_ms: 0.112583
+  type: 'test'
+  ...
+# Subtest: changed delayed ETA, recovery, unknown and historical snapshots remain distinct
+ok 6 - changed delayed ETA, recovery, unknown and historical snapshots remain distinct
+  ---
+  duration_ms: 0.087708
+  type: 'test'
+  ...
+# Subtest: terminal trip changes do not create delay notices; clock alone creates none
+ok 7 - terminal trip changes do not create delay notices; clock alone creates none
+  ---
+  duration_ms: 0.074167
+  type: 'test'
+  ...
+# Subtest: driver acceptance gates change notice but not predicted delay
+ok 8 - driver acceptance gates change notice but not predicted delay
+  ---
+  duration_ms: 0.093667
+  type: 'test'
+  ...
+# Subtest: delivery then explicit acknowledgement; invalid transitions rejected
+ok 9 - delivery then explicit acknowledgement; invalid transitions rejected
+  ---
+  duration_ms: 0.2765
+  type: 'test'
+  ...
+# Subtest: unreachable and retry preserve history and do not reschedule; channel affects future attempt
+ok 10 - unreachable and retry preserve history and do not reschedule; channel affects future attempt
+  ---
+  duration_ms: 0.287792
+  type: 'test'
+  ...
+# Subtest: contact validates 1-500 trimmed characters and preserves trip/snapshot on review
+ok 11 - contact validates 1-500 trimmed characters and preserves trip/snapshot on review
+  ---
+  duration_ms: 0.162916
+  type: 'test'
+  ...
+# Subtest: fixture scenarios are deterministic and distinguish late/unknown return states
+ok 12 - fixture scenarios are deterministic and distinguish late/unknown return states
+  ---
+  duration_ms: 0.053291
+  type: 'test'
+  ...
+# Subtest: durable state reloads and a stale editor cannot overwrite a newer revision
+ok 13 - durable state reloads and a stale editor cannot overwrite a newer revision
+  ---
+  duration_ms: 0.894416
+  type: 'test'
+  ...
+# Subtest: serialized same-revision concurrent writes cannot both succeed
+ok 14 - serialized same-revision concurrent writes cannot both succeed
+  ---
+  duration_ms: 0.12975
+  type: 'test'
+  ...
+# Subtest: no-op does not bump revision; reset cannot restore a stale revision
+ok 15 - no-op does not bump revision; reset cannot restore a stale revision
+  ---
+  duration_ms: 0.088042
+  type: 'test'
+  ...
+# Subtest: unavailable storage or locks is explicitly temporary, not cross-tab durable
+ok 16 - unavailable storage or locks is explicitly temporary, not cross-tab durable
+  ---
+  duration_ms: 0.15475
+  type: 'test'
+  ...
+# Subtest: failed durable write leaves saved data unchanged and labels temporary state
+ok 17 - failed durable write leaves saved data unchanged and labels temporary state
+  ---
+  duration_ms: 0.131583
+  type: 'test'
+  ...
+# Subtest: FR-017 elapsed estimates warn without inventing arrival, history or new input time
+ok 18 - FR-017 elapsed estimates warn without inventing arrival, history or new input time
+  ---
+  duration_ms: 1.101209
+  type: 'test'
+  ...
+# Subtest: FR-017 exact ETA, unknown and terminal statuses retain distinct meanings
+ok 19 - FR-017 exact ETA, unknown and terminal statuses retain distinct meanings
+  ---
+  duration_ms: 0.084833
+  type: 'test'
+  ...
+# Subtest: FR-010 revised: a changed elapsed ETA never issues a recovery notice
+ok 20 - FR-010 revised: a changed elapsed ETA never issues a recovery notice
+  ---
+  duration_ms: 0.143833
+  type: 'test'
+  ...
+# Subtest: FR-018 early discovery plus late delivery cannot imply early recorded delivery
+ok 21 - FR-018 early discovery plus late delivery cannot imply early recorded delivery
+  ---
+  duration_ms: 0.140625
+  type: 'test'
+  ...
+# Subtest: FR-018 strict-before deadline distinguishes pending, no evidence and exact-end delivery
+ok 22 - FR-018 strict-before deadline distinguishes pending, no evidence and exact-end delivery
+  ---
+  duration_ms: 0.085166
+  type: 'test'
+  ...
+# Subtest: FR-018 early delivery remains early after later acknowledgement; sent is not delivery
+ok 23 - FR-018 early delivery remains early after later acknowledgement; sent is not delivery
+  ---
+  duration_ms: 0.17275
+  type: 'test'
+  ...
+# Subtest: FR-018 retry preserves unreachable evidence while using current preference
+ok 24 - FR-018 retry preserves unreachable evidence while using current preference
+  ---
+  duration_ms: 0.116
+  type: 'test'
+  ...
+# Subtest: V2 comparison fixtures reproduce elapsed and late-delivery evidence deterministically
+ok 25 - V2 comparison fixtures reproduce elapsed and late-delivery evidence deterministically
+  ---
+  duration_ms: 0.084041
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.123792

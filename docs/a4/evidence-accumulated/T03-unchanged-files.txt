@@ -1,0 +1,9 @@
+# sha256 of unchanged V2 modules: start point 3301002 vs branch HEAD
+10bb8c0af160f57cd34839c87cb9f00f6660a55678b293d49146f2e0f1a9141b  frontend/domain.js
+c618eaed5eaa7c285d89d5ae588dec3ae663294d76b9911a74cc004371af83f5  frontend/store.js
+d4c6f0cb05a8f0583a1ce854c1f4469e7974563b73606ac44d55209706fc4f79  frontend/index.html
+-- branch --
+10bb8c0af160f57cd34839c87cb9f00f6660a55678b293d49146f2e0f1a9141b  frontend/domain.js
+c618eaed5eaa7c285d89d5ae588dec3ae663294d76b9911a74cc004371af83f5  frontend/store.js
+d4c6f0cb05a8f0583a1ce854c1f4469e7974563b73606ac44d55209706fc4f79  frontend/index.html
+-- git diff --stat 3301002 HEAD -- specs/001-trip-status specs/002-truthful-updates (empty = byte-identical) --

@@ -1,0 +1,329 @@
+# node --test on branch a4-accumulated-alt-js @ d0dd5ef, node v22.23.4, 2026-11-30T19:46:35Z
+TAP version 13
+# Subtest: fixtures keep distinct immutable outbound/return schedule and valid service-day time
+ok 1 - fixtures keep distinct immutable outbound/return schedule and valid service-day time
+  ---
+  duration_ms: 0.671583
+  type: 'test'
+  ...
+# Subtest: ETA equality, ahead, unknown and terminal status are truthful
+ok 2 - ETA equality, ahead, unknown and terminal status are truthful
+  ---
+  duration_ms: 0.114916
+  type: 'test'
+  ...
+# Subtest: update is pure, preserves windows, rejects invalid status/time and no-op duplicate
+ok 3 - update is pure, preserves windows, rejects invalid status/time and no-op duplicate
+  ---
+  duration_ms: 0.779292
+  type: 'test'
+  ...
+# Subtest: early delay notice snapshots ETA/window and starts sent only
+ok 4 - early delay notice snapshots ETA/window and starts sent only
+  ---
+  duration_ms: 0.077958
+  type: 'test'
+  ...
+# Subtest: at-end and late discovery never fabricate early notice
+ok 5 - at-end and late discovery never fabricate early notice
+  ---
+  duration_ms: 0.113125
+  type: 'test'
+  ...
+# Subtest: changed delayed ETA, recovery, unknown and historical snapshots remain distinct
+ok 6 - changed delayed ETA, recovery, unknown and historical snapshots remain distinct
+  ---
+  duration_ms: 0.090333
+  type: 'test'
+  ...
+# Subtest: terminal trip changes do not create delay notices; clock alone creates none
+ok 7 - terminal trip changes do not create delay notices; clock alone creates none
+  ---
+  duration_ms: 0.076084
+  type: 'test'
+  ...
+# Subtest: driver acceptance gates change notice but not predicted delay
+ok 8 - driver acceptance gates change notice but not predicted delay
+  ---
+  duration_ms: 0.096084
+  type: 'test'
+  ...
+# Subtest: delivery then explicit acknowledgement; invalid transitions rejected
+ok 9 - delivery then explicit acknowledgement; invalid transitions rejected
+  ---
+  duration_ms: 0.294375
+  type: 'test'
+  ...
+# Subtest: unreachable and retry preserve history and do not reschedule; channel affects future attempt
+ok 10 - unreachable and retry preserve history and do not reschedule; channel affects future attempt
+  ---
+  duration_ms: 0.426458
+  type: 'test'
+  ...
+# Subtest: contact validates 1-500 trimmed characters and preserves trip/snapshot on review
+ok 11 - contact validates 1-500 trimmed characters and preserves trip/snapshot on review
+  ---
+  duration_ms: 0.21125
+  type: 'test'
+  ...
+# Subtest: fixture scenarios are deterministic and distinguish late/unknown return states
+ok 12 - fixture scenarios are deterministic and distinguish late/unknown return states
+  ---
+  duration_ms: 0.064459
+  type: 'test'
+  ...
+# Subtest: F1: comparison exposes the four facts, saved revision and as-of (FR-020)
+ok 13 - F1: comparison exposes the four facts, saved revision and as-of (FR-020)
+  ---
+  duration_ms: 1.277042
+  type: 'test'
+  ...
+# Subtest: F1: inspection is pure — no draft change, no state change (FR-021)
+ok 14 - F1: inspection is pure — no draft change, no state change (FR-021)
+  ---
+  duration_ms: 0.189458
+  type: 'test'
+  ...
+# Subtest: F1: keep draft retains all three values and reviews the saved revision (FR-022/023)
+ok 15 - F1: keep draft retains all three values and reviews the saved revision (FR-022/023)
+  ---
+  duration_ms: 0.073625
+  type: 'test'
+  ...
+# Subtest: F1: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+ok 16 - F1: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+  ---
+  duration_ms: 0.086584
+  type: 'test'
+  ...
+# Subtest: F1: saving adopted values that equal the saved record is a no-op (AS-34)
+ok 17 - F1: saving adopted values that equal the saved record is a no-op (AS-34)
+  ---
+  duration_ms: 0.093709
+  type: 'test'
+  ...
+# Subtest: F2: comparison exposes the four facts, saved revision and as-of (FR-020)
+ok 18 - F2: comparison exposes the four facts, saved revision and as-of (FR-020)
+  ---
+  duration_ms: 0.057166
+  type: 'test'
+  ...
+# Subtest: F2: inspection is pure — no draft change, no state change (FR-021)
+ok 19 - F2: inspection is pure — no draft change, no state change (FR-021)
+  ---
+  duration_ms: 0.092583
+  type: 'test'
+  ...
+# Subtest: F2: keep draft retains all three values and reviews the saved revision (FR-022/023)
+ok 20 - F2: keep draft retains all three values and reviews the saved revision (FR-022/023)
+  ---
+  duration_ms: 0.14125
+  type: 'test'
+  ...
+# Subtest: F2: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+ok 21 - F2: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+  ---
+  duration_ms: 0.190625
+  type: 'test'
+  ...
+# Subtest: F2: saving adopted values that equal the saved record is a no-op (AS-34)
+ok 22 - F2: saving adopted values that equal the saved record is a no-op (AS-34)
+  ---
+  duration_ms: 0.201167
+  type: 'test'
+  ...
+# Subtest: F3: comparison exposes the four facts, saved revision and as-of (FR-020)
+ok 23 - F3: comparison exposes the four facts, saved revision and as-of (FR-020)
+  ---
+  duration_ms: 0.067583
+  type: 'test'
+  ...
+# Subtest: F3: inspection is pure — no draft change, no state change (FR-021)
+ok 24 - F3: inspection is pure — no draft change, no state change (FR-021)
+  ---
+  duration_ms: 0.053
+  type: 'test'
+  ...
+# Subtest: F3: keep draft retains all three values and reviews the saved revision (FR-022/023)
+ok 25 - F3: keep draft retains all three values and reviews the saved revision (FR-022/023)
+  ---
+  duration_ms: 0.027958
+  type: 'test'
+  ...
+# Subtest: F3: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+ok 26 - F3: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+  ---
+  duration_ms: 0.107875
+  type: 'test'
+  ...
+# Subtest: F3: saving adopted values that equal the saved record is a no-op (AS-34)
+ok 27 - F3: saving adopted values that equal the saved record is a no-op (AS-34)
+  ---
+  duration_ms: 0.024167
+  type: 'test'
+  ...
+# Subtest: F4: comparison exposes the four facts, saved revision and as-of (FR-020)
+ok 28 - F4: comparison exposes the four facts, saved revision and as-of (FR-020)
+  ---
+  duration_ms: 0.025042
+  type: 'test'
+  ...
+# Subtest: F4: inspection is pure — no draft change, no state change (FR-021)
+ok 29 - F4: inspection is pure — no draft change, no state change (FR-021)
+  ---
+  duration_ms: 0.033292
+  type: 'test'
+  ...
+# Subtest: F4: keep draft retains all three values and reviews the saved revision (FR-022/023)
+ok 30 - F4: keep draft retains all three values and reviews the saved revision (FR-022/023)
+  ---
+  duration_ms: 0.023916
+  type: 'test'
+  ...
+# Subtest: F4: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+ok 31 - F4: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+  ---
+  duration_ms: 0.028667
+  type: 'test'
+  ...
+# Subtest: F4: saving adopted values that equal the saved record is a no-op (AS-34)
+ok 32 - F4: saving adopted values that equal the saved record is a no-op (AS-34)
+  ---
+  duration_ms: 0.021375
+  type: 'test'
+  ...
+# Subtest: F5: comparison exposes the four facts, saved revision and as-of (FR-020)
+ok 33 - F5: comparison exposes the four facts, saved revision and as-of (FR-020)
+  ---
+  duration_ms: 0.033916
+  type: 'test'
+  ...
+# Subtest: F5: inspection is pure — no draft change, no state change (FR-021)
+ok 34 - F5: inspection is pure — no draft change, no state change (FR-021)
+  ---
+  duration_ms: 0.031291
+  type: 'test'
+  ...
+# Subtest: F5: keep draft retains all three values and reviews the saved revision (FR-022/023)
+ok 35 - F5: keep draft retains all three values and reviews the saved revision (FR-022/023)
+  ---
+  duration_ms: 0.021292
+  type: 'test'
+  ...
+# Subtest: F5: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+ok 36 - F5: adopt latest previews saved values without inventing acceptance; restore is exact (FR-023/024)
+  ---
+  duration_ms: 0.025916
+  type: 'test'
+  ...
+# Subtest: F5: saving adopted values that equal the saved record is a no-op (AS-34)
+ok 37 - F5: saving adopted values that equal the saved record is a no-op (AS-34)
+  ---
+  duration_ms: 0.021209
+  type: 'test'
+  ...
+# Subtest: a further peer update invalidates a reviewed draft but keeps candidate and original (AS-30)
+ok 38 - a further peer update invalidates a reviewed draft but keeps candidate and original (AS-30)
+  ---
+  duration_ms: 0.051
+  type: 'test'
+  ...
+# Subtest: typing keeps review metadata; restore without an original is a no-op
+ok 39 - typing keeps review metadata; restore without an original is a no-op
+  ---
+  duration_ms: 0.035583
+  type: 'test'
+  ...
+# Subtest: durable state reloads and a stale editor cannot overwrite a newer revision
+ok 40 - durable state reloads and a stale editor cannot overwrite a newer revision
+  ---
+  duration_ms: 0.94625
+  type: 'test'
+  ...
+# Subtest: serialized same-revision concurrent writes cannot both succeed
+ok 41 - serialized same-revision concurrent writes cannot both succeed
+  ---
+  duration_ms: 0.100209
+  type: 'test'
+  ...
+# Subtest: no-op does not bump revision; reset cannot restore a stale revision
+ok 42 - no-op does not bump revision; reset cannot restore a stale revision
+  ---
+  duration_ms: 0.114708
+  type: 'test'
+  ...
+# Subtest: unavailable storage or locks is explicitly temporary, not cross-tab durable
+ok 43 - unavailable storage or locks is explicitly temporary, not cross-tab durable
+  ---
+  duration_ms: 0.118708
+  type: 'test'
+  ...
+# Subtest: failed durable write leaves saved data unchanged and labels temporary state
+ok 44 - failed durable write leaves saved data unchanged and labels temporary state
+  ---
+  duration_ms: 0.134334
+  type: 'test'
+  ...
+# Subtest: A4-CR-1 F2 race: a save on an obsolete reviewed revision is rejected; re-review then succeeds
+ok 45 - A4-CR-1 F2 race: a save on an obsolete reviewed revision is rejected; re-review then succeeds
+  ---
+  duration_ms: 0.610084
+  type: 'test'
+  ...
+# Subtest: FR-017 elapsed estimates warn without inventing arrival, history or new input time
+ok 46 - FR-017 elapsed estimates warn without inventing arrival, history or new input time
+  ---
+  duration_ms: 1.099875
+  type: 'test'
+  ...
+# Subtest: FR-017 exact ETA, unknown and terminal statuses retain distinct meanings
+ok 47 - FR-017 exact ETA, unknown and terminal statuses retain distinct meanings
+  ---
+  duration_ms: 0.081459
+  type: 'test'
+  ...
+# Subtest: FR-010 revised: a changed elapsed ETA never issues a recovery notice
+ok 48 - FR-010 revised: a changed elapsed ETA never issues a recovery notice
+  ---
+  duration_ms: 0.139833
+  type: 'test'
+  ...
+# Subtest: FR-018 early discovery plus late delivery cannot imply early recorded delivery
+ok 49 - FR-018 early discovery plus late delivery cannot imply early recorded delivery
+  ---
+  duration_ms: 0.139792
+  type: 'test'
+  ...
+# Subtest: FR-018 strict-before deadline distinguishes pending, no evidence and exact-end delivery
+ok 50 - FR-018 strict-before deadline distinguishes pending, no evidence and exact-end delivery
+  ---
+  duration_ms: 0.085167
+  type: 'test'
+  ...
+# Subtest: FR-018 early delivery remains early after later acknowledgement; sent is not delivery
+ok 51 - FR-018 early delivery remains early after later acknowledgement; sent is not delivery
+  ---
+  duration_ms: 0.173708
+  type: 'test'
+  ...
+# Subtest: FR-018 retry preserves unreachable evidence while using current preference
+ok 52 - FR-018 retry preserves unreachable evidence while using current preference
+  ---
+  duration_ms: 0.11475
+  type: 'test'
+  ...
+# Subtest: V2 comparison fixtures reproduce elapsed and late-delivery evidence deterministically
+ok 53 - V2 comparison fixtures reproduce elapsed and late-delivery evidence deterministically
+  ---
+  duration_ms: 0.084459
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 79.376
