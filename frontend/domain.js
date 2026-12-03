@@ -167,6 +167,14 @@ export function applyCommand(state, cmd) {
   fail('This action is not supported in the V1 demo.');
 }
 
+/** The values a trip form shows and saves: the dispatcher's draft, or the latest saved values being previewed. */
+export const draftCandidate = draft => draft.choice === 'latest' ? draft.latest : draft.values;
+/** Records an explicit choice against the saved revision on display. The original draft values never change. */
+export function reviewDraft(draft, choice, trip, revision) {
+  const latest = choice === 'latest' ? { eta: timeInput(trip.eta), status: trip.status, acceptedChange: false } : null;
+  return { ...draft, revision, choice, latest };
+}
+
 export function noticeTitle(notice) {
   return { elapsed: 'Your arrival estimate needs an update', delay: 'Your pickup is delayed', recovery: 'Your estimate is back within the window', unavailable: 'Your arrival estimate is unavailable', change: 'Your pickup information has changed' }[notice.kind];
 }

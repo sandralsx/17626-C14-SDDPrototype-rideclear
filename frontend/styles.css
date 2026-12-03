@@ -7,3 +7,7 @@
 
 /* V2 keeps the established warning palette and stable acknowledgement location. */
 .pill.elapsed{color:var(--warn);background:var(--warn-bg)}.eta-block.elapsed{border-color:var(--warn);background:var(--warn-bg)}.trip-button .leg-state.elapsed{color:var(--warn)}button[aria-disabled=true]{background:var(--soft);color:var(--action);cursor:default}.history{overflow-wrap:anywhere}.notice-meta{flex-wrap:wrap}
+
+/* Draft and latest saved values, compared inside the trip editor. */
+.draft-review>strong{display:block;font-size:15px;color:var(--ink)}.draft-review table{width:100%;border-collapse:collapse;margin:10px 0 4px;color:var(--ink);line-height:1.4}.draft-review th,.draft-review td{text-align:left;vertical-align:top;padding:8px 8px 8px 0;border-top:1px solid #dfc08f;overflow-wrap:anywhere}.draft-review thead th,.draft-review thead td{border-top:0}.draft-review th span{display:block;font-weight:400}.draft-review tbody th{font-weight:400;width:30%}.draft-review tbody td{font-weight:700}.draft-review p{margin:10px 0 0;color:var(--ink)}
+.draft-review button{font-size:14px;min-height:44px}.draft-review button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.field input[readonly],.field select:disabled{background:#edf2f5;color:var(--ink);opacity:1}
