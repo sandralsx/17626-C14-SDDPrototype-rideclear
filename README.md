@@ -14,6 +14,20 @@
 
 The assignment submits one repository URL. The technical components are preserved and linked here. The current English Learning Log includes the student's revisions, confirmed on 2026-11-12, under the student-reported instructor update allowing AI drafting followed by personal revision. The student confirmed that they and their teammates operated V1 and V2. AI-assisted technical checks remain distinguished from procedures personally repeated by the team. This default-branch submission includes the current log and subsequent documentation updates. The preserved v1/v2 tags retain the original prototype releases; current submission documents are linked from this README. Unresolved verification and stakeholder questions remain explicitly recorded.
 
+## Assignment 4
+
+The selected change request is **A4-CR-1: draft-aware concurrent editing**. The selected continuation branch is **Living spec**. Implementation work remains on the separate mode branches; the default branch collects the group documents, evaluation evidence and original session logs.
+
+| Member | Mode and implementation branch | Evaluation evidence | Raw Claude Code session logs |
+| --- | --- | --- | --- |
+| Shuxin Liu | [Living spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-living-liushuxin) | [Evidence](docs/a4/evidence-living.md) · [Screenshots and records](docs/a4/evidence-living/README.md) | [Living logs: 3 JSONL files](docs/a4/session-logs-living/README.md) |
+| Jiashen Du | [Accumulated changes](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-accumulated-alt-js) | [Evidence](docs/a4/evidence-accumulated.md) | [Accumulated logs](docs/a4/session-logs-accumulated/) |
+| Qingyuan Yao | [Discarded spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-discarded-qingyuan) | Step 5 evidence not yet present on the default branch | Session logs not yet present on the default branch |
+
+Shared materials: [Change request analysis](docs/a4/analysis.md), [quality requirement, acceptance criteria and V2 baseline](docs/a4/quality-requirement.md), [baseline evidence](docs/a4/baseline-evidence/README.md), [A4 goal model](docs/a4/goal-model-a4.md), and the [official starter kit](a4-kit/README.md).
+
+V3 deployment, the RTM update and the A4 Learning Log remain to be completed. The existing [Prototype V2](https://rideclear-a3-v2-shuxin-20261107.tomato-star.chatgpt.site) remains available for comparison.
+
 ## Team GitHub accounts
 
 - [Shuxin Liu / sandralsx](https://github.com/sandralsx) — repository owner.

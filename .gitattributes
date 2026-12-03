@@ -5,3 +5,5 @@ sources/** -text
 frontend/** text eol=lf
 tests/** text eol=lf
 scripts/** text eol=lf
+a4-kit/*.sh text eol=lf
+docs/a4/session-logs-*/**/*.jsonl -text

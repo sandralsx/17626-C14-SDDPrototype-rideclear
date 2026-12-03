@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-23",
+  "source": "frozen v2 tag fd85ce812870ec0e42b17a56b736d172e74a9967; current frontend hashes match",
+  "publicUrl": "https://rideclear-a3-v2-shuxin-20261107.tomato-star.chatgpt.site",
+  "concurrencyCases": 5,
+  "draftPreserved": 5,
+  "staleWritesRejected": 5,
+  "refreshDiscardedDraft": 5,
+  "smallViewportEvidence": "B13/B14 use actual nested browsing contexts of 375 and 320 CSS pixels. B08/B09/B10 are invalid attempts because requested conditions did not take effect.",
+  "browserZoom200": "Not verified; no pass claim",
+  "tester": "AI-controlled browser checks; not a participant usability study or a record of human team execution"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "case": "375",
+    "value": {
+      "clientWidth": 360,
+      "controls": [
+        {
+          "id": "ack-N1",
+          "left": 41,
+          "right": 319,
+          "width": 278
+        },
+        {
+          "id": "contact-message",
+          "left": 41,
+          "right": 319,
+          "width": 278
+        },
+        {
+          "id": "contact-submit",
+          "left": 41,
+          "right": 319,
+          "width": 278
+        }
+      ],
+      "scrollWidth": 360,
+      "width": 375
+    }
+  },
+  {
+    "case": "320",
+    "value": {
+      "clientWidth": 305,
+      "controls": [
+        {
+          "id": "ack-N1",
+          "left": 41,
+          "right": 264,
+          "width": 223
+        },
+        {
+          "id": "contact-message",
+          "left": 41,
+          "right": 264,
+          "width": 223
+        },
+        {
+          "id": "contact-submit",
+          "left": 41,
+          "right": 264,
+          "width": 223
+        }
+      ],
+      "scrollWidth": 305,
+      "width": 320
+    }
+  }
+]

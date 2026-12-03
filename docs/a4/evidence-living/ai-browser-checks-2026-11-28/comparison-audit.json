@@ -1,0 +1,142 @@
+[
+  {
+    "fixture": "F1",
+    "path": "adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F2",
+    "path": "keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F2",
+    "path": "reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F2",
+    "path": "adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F3",
+    "path": "keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F3",
+    "path": "reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F3",
+    "path": "adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F4",
+    "path": "keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F4",
+    "path": "reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F4",
+    "path": "adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F1",
+    "path": "keyboard keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F1",
+    "path": "keyboard reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F1",
+    "path": "keyboard adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "keyboard keep",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "keyboard reverse",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F5",
+    "path": "keyboard adopt",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  },
+  {
+    "fixture": "F2",
+    "path": "race after reviewed choice",
+    "fourFacts": true,
+    "noInspectionWrite": true,
+    "retainedDraft": true
+  }
+]

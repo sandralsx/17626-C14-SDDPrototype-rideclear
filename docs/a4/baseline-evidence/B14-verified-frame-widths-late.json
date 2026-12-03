@@ -1,0 +1,16 @@
+[
+  {
+    "frame": "v375",
+    "actualWidth": 375,
+    "clientWidth": 360,
+    "scrollWidth": 360,
+    "overflow": 0
+  },
+  {
+    "frame": "v320",
+    "actualWidth": 320,
+    "clientWidth": 305,
+    "scrollWidth": 305,
+    "overflow": 0
+  }
+]

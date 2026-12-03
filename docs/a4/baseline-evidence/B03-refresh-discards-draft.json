@@ -1,0 +1,14 @@
+{
+  "before": {
+    "accepted": true,
+    "eta": "17:25",
+    "status": "en-route"
+  },
+  "after": {
+    "accepted": false,
+    "eta": "17:40",
+    "feedback": "Form refreshed with the latest demo values.",
+    "revision": "Same-browser shared demo · revision 1",
+    "status": "en-route"
+  }
+}

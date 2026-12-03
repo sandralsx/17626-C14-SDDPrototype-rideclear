@@ -1,0 +1,73 @@
+{
+  "case": {
+    "id": "F5-draft-unknown",
+    "trip": "return",
+    "draft": {
+      "eta": "",
+      "status": "en-route",
+      "accepted": true
+    },
+    "peer": {
+      "eta": "17:20",
+      "status": "en-route"
+    }
+  },
+  "peerSaved": {
+    "accepted": false,
+    "buttons": [
+      "Save pickup update",
+      "Send change notice"
+    ],
+    "communication": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+    "editorText": "RETURN TRIP\n\nUpdate pickup information\n\nOriginal window 5:00 PM – 5:30 PM stays fixed.\n\nEstimated arrival · Eastern\nLeave blank if no estimate is available.\nVehicle status\nScheduled\nOn the way\nVehicle arrived\nTrip completed\nDriver accepted this pickup-information change (simulated)\n\nA predicted delay triggers its own notice, even without driver acceptance.\n\nSave pickup update\nSend change notice\nDemo service time · Eastern\nMove forward to test when a delay is identified.\nSet demo time\nRider's preferred channel\nSMS (simulated)\nPhone (simulated)\nEmail (simulated)\nSave channel preference",
+    "error": "",
+    "eta": "17:20",
+    "revision": "Same-browser shared demo · revision 12",
+    "status": "en-route"
+  },
+  "stale": {
+    "accepted": true,
+    "buttons": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ],
+    "communication": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+    "editorText": "RETURN TRIP\n\nUpdate pickup information\n\nOriginal window 5:00 PM – 5:30 PM stays fixed.\n\nThe demo data changed. Review fresh values before saving.\nRefresh this form\nEstimated arrival · Eastern\nLeave blank if no estimate is available.\nVehicle status\nScheduled\nOn the way\nVehicle arrived\nTrip completed\nDriver accepted this pickup-information change (simulated)\n\nA predicted delay triggers its own notice, even without driver acceptance.\n\nSave pickup update\nSend change notice\nDemo service time · Eastern\nMove forward to test when a delay is identified.\nSet demo time\nRider's preferred channel\nSMS (simulated)\nPhone (simulated)\nEmail (simulated)\nSave channel preference",
+    "error": "",
+    "eta": "",
+    "revision": "Same-browser shared demo · revision 12",
+    "status": "en-route"
+  },
+  "blocked": {
+    "accepted": true,
+    "buttons": [
+      "Refresh this form",
+      "Save pickup update",
+      "Send change notice"
+    ],
+    "communication": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+    "editorText": "RETURN TRIP\n\nUpdate pickup information\n\nOriginal window 5:00 PM – 5:30 PM stays fixed.\n\nThe demo data changed. Review fresh values before saving.\nRefresh this form\nEstimated arrival · Eastern\nLeave blank if no estimate is available.\nVehicle status\nScheduled\nOn the way\nVehicle arrived\nTrip completed\nDriver accepted this pickup-information change (simulated)\n\nA predicted delay triggers its own notice, even without driver acceptance.\n\nThe data changed in another view. Review the latest values and try again.\nSave pickup update\nSend change notice\nDemo service time · Eastern\nMove forward to test when a delay is identified.\nSet demo time\nRider's preferred channel\nSMS (simulated)\nPhone (simulated)\nEmail (simulated)\nSave channel preference",
+    "error": "The data changed in another view. Review the latest values and try again.",
+    "eta": "",
+    "revision": "Same-browser shared demo · revision 12",
+    "status": "en-route"
+  },
+  "refreshed": {
+    "accepted": false,
+    "buttons": [
+      "Save pickup update",
+      "Send change notice"
+    ],
+    "communication": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+    "editorText": "RETURN TRIP\n\nUpdate pickup information\n\nOriginal window 5:00 PM – 5:30 PM stays fixed.\n\nEstimated arrival · Eastern\nLeave blank if no estimate is available.\nVehicle status\nScheduled\nOn the way\nVehicle arrived\nTrip completed\nDriver accepted this pickup-information change (simulated)\n\nA predicted delay triggers its own notice, even without driver acceptance.\n\nSave pickup update\nSend change notice\nDemo service time · Eastern\nMove forward to test when a delay is identified.\nSet demo time\nRider's preferred channel\nSMS (simulated)\nPhone (simulated)\nEmail (simulated)\nSave channel preference",
+    "error": "",
+    "eta": "17:20",
+    "revision": "Same-browser shared demo · revision 12",
+    "status": "en-route"
+  },
+  "staleDraftPreserved": true,
+  "staleWriteRejected": true,
+  "refreshLostDraft": true,
+  "executedAt": "2026-11-23T19:49:25.275Z"
+}

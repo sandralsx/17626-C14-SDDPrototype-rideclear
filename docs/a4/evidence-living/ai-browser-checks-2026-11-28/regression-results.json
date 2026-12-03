@@ -1,0 +1,265 @@
+[
+  {
+    "check": "R-05 saved state persists after reload",
+    "before": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 48",
+      "height": 900,
+      "noticeCount": 3,
+      "noticeText": "Communication record\n3\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN3 · Return\nsent\n\nCreated 8:45 AM\n\nYour estimate is back within the window\n\nReturn trip · Recorded estimated arrival 5:25 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN2 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:50 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 48,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "",
+      "focus": "",
+      "footer": "Same-browser shared demo · revision 48",
+      "height": 900,
+      "noticeCount": 3,
+      "noticeText": "Communication record\n3\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN3 · Return\nsent\n\nCreated 8:45 AM\n\nYour estimate is back within the window\n\nReturn trip · Recorded estimated arrival 5:25 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN2 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:50 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 48,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true
+  },
+  {
+    "check": "R-04 blank contact rejected without state change",
+    "before": {
+      "error": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "footer": "Same-browser shared demo · revision 49",
+      "message": "",
+      "ride": "OUTBOUND PICKUP\n\nYour pickup details\nRC-104\nPickup\nMaple Street home\nDestination\nRiverside Community Center\nOriginal scheduled pickup window\n9:00 AM – 9:20 AM\nLatest estimated arrival\n9:10 AM\nWithin pickup window\n\nThe current estimate is within your scheduled pickup window.\n\nVehicle\nAccessible van 12\nVehicle status\nOn the way\n\nEstimate updated at 8:40 AM · Eastern\nBoth the estimate and the service time are simulated."
+    },
+    "after": {
+      "error": "Enter a message of 1–500 characters. Spaces alone do not count.",
+      "feedback": "Enter a message of 1–500 characters. Spaces alone do not count.",
+      "footer": "Same-browser shared demo · revision 49",
+      "message": "",
+      "ride": "OUTBOUND PICKUP\n\nYour pickup details\nRC-104\nPickup\nMaple Street home\nDestination\nRiverside Community Center\nOriginal scheduled pickup window\n9:00 AM – 9:20 AM\nLatest estimated arrival\n9:10 AM\nWithin pickup window\n\nThe current estimate is within your scheduled pickup window.\n\nVehicle\nAccessible van 12\nVehicle status\nOn the way\n\nEstimate updated at 8:40 AM · Eastern\nBoth the estimate and the service time are simulated."
+    },
+    "pass": true
+  },
+  {
+    "check": "R-04 contact receipt and review do not reschedule",
+    "receipt": {
+      "error": "",
+      "feedback": "Demo request received. Dispatch can review it; your schedule has not changed.",
+      "footer": "Same-browser shared demo · revision 50",
+      "message": "",
+      "receipt": "Demo request received · R1\nSent at 8:45 AM · ETA snapshot 9:10 AM.\nNo schedule change has been approved.",
+      "ride": "OUTBOUND PICKUP\n\nYour pickup details\nRC-104\nPickup\nMaple Street home\nDestination\nRiverside Community Center\nOriginal scheduled pickup window\n9:00 AM – 9:20 AM\nLatest estimated arrival\n9:10 AM\nWithin pickup window\n\nThe current estimate is within your scheduled pickup window.\n\nVehicle\nAccessible van 12\nVehicle status\nOn the way\n\nEstimate updated at 8:40 AM · Eastern\nBoth the estimate and the service time are simulated."
+    },
+    "before": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:10",
+      "feedback": "Demo request received. Dispatch can review it; your schedule has not changed.",
+      "focus": "view-dispatch",
+      "footer": "Same-browser shared demo · revision 50",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 50,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:10",
+      "feedback": "Request marked reviewed. The trip schedule is unchanged.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 51",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 51,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "requests": "Rider requests\n0 open\nR1 · Outbound\nReviewed\n\nAI supplementary check: revised pickup does not work. Please review.\n\nSubmitted 8:45 AM · ETA snapshot 9:10 AM.\nReview does not approve or apply a new schedule.\n\nReviewed 8:45 AM",
+    "pass": true
+  },
+  {
+    "check": "R-05 contact draft/focus retained and stale submission rejected",
+    "before": {
+      "error": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "contact-message",
+      "footer": "Same-browser shared demo · revision 64",
+      "message": "AI supplemental focused contact draft."
+    },
+    "afterPeer": {
+      "error": "",
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "focus": "contact-message",
+      "footer": "Same-browser shared demo · revision 65",
+      "message": "AI supplemental focused contact draft."
+    },
+    "rejected": {
+      "error": "The data changed in another view. Review the latest values and try again.",
+      "feedback": "The data changed in another view. Review the latest values and try again.",
+      "focus": "contact-message",
+      "footer": "Same-browser shared demo · revision 65",
+      "message": "AI supplemental focused contact draft."
+    },
+    "pass": true
+  },
+  {
+    "check": "R-08 driver acceptance gates change notice, not delay",
+    "result": {
+      "accepted": false,
+      "comparison": [],
+      "error": "Record simulated driver acceptance before sending a change notice. Delay notices do not wait for acceptance.",
+      "eta": "17:45",
+      "feedback": "Record simulated driver acceptance before sending a change notice. Delay notices do not wait for acceptance.",
+      "focus": "send-change",
+      "footer": "Same-browser shared demo · revision 54",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 4:50 PM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 54,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true
+  },
+  {
+    "check": "R-08 retry retains SMS unreachable and uses Phone; FR-018 delivery at deadline is not early",
+    "retry": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:45",
+      "feedback": "New simulated send attempt recorded. Previous attempt remains in history.",
+      "focus": "",
+      "footer": "Same-browser shared demo · revision 57",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 4:50 PM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable 4:50 PM\nPhone · attempt 2\nSent 4:50 PM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 57,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "delivered": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:45",
+      "feedback": "Simulated notice outcome recorded: delivered.",
+      "focus": "",
+      "footer": "Same-browser shared demo · revision 59",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\ndelivered\n\nIdentified 4:50 PM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:45 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery recorded at or after window end · follow-up needed. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 4:50 PM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable 4:50 PM\nPhone · attempt 2\nSent 4:50 PM\nDelivered 5:30 PM\nAcknowledged not recorded\nUnreachable not recorded\nRecord external acknowledgement",
+      "revision": 59,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true
+  },
+  {
+    "check": "FR-019 keyboard acknowledgement retains control, repeat is no-op, next Tab continues",
+    "route": [
+      "view-rider",
+      "view-dispatch",
+      "leg-outbound",
+      "leg-return",
+      "ack-N1"
+    ],
+    "first": {
+      "comparison": [],
+      "feedback": "Simulated notice outcome recorded: acknowledged.",
+      "focus": "ack-N1",
+      "footer": "Same-browser shared demo · revision 61",
+      "height": 900,
+      "noticeCount": null,
+      "revision": 61,
+      "width": 1280
+    },
+    "repeat": {
+      "comparison": [],
+      "feedback": "Simulated notice outcome recorded: acknowledged.",
+      "focus": "ack-N1",
+      "footer": "Same-browser shared demo · revision 61",
+      "height": 900,
+      "noticeCount": null,
+      "revision": 61,
+      "width": 1280
+    },
+    "next": {
+      "comparison": [],
+      "feedback": "Simulated notice outcome recorded: acknowledged.",
+      "focus": "contact-message",
+      "footer": "Same-browser shared demo · revision 61",
+      "height": 900,
+      "noticeCount": null,
+      "revision": 61,
+      "width": 1280
+    },
+    "visibleSnapshot": "- link \"Skip to trip information\":\n  - /url: \"#main\"\n- banner:\n  - link \"RideClear home\":\n    - /url: ./\n    - text: RideClear\n    - generic: Your ride, clearly.\n  - group \"Demo view\":\n    - button \"Rider view\" [pressed]\n    - button \"Dispatch view\"\n  - generic: Prototype V2\n- strong: Demo service\n- generic: Fictional trips · simulated messages · no real ride changes\n- main:\n  - paragraph: SATURDAY, NOVEMBER 7\n  - heading \"Your rides today\" [level=1]\n  - paragraph: Know your pickup time. Stay informed if it changes.\n  - generic: Demo service time · Eastern\n  - strong: 5:35 PM\n  - navigation \"Today's trip legs\":\n    - paragraph: TODAY'S TRIPS\n    - button \"Outbound Riverside Community Center 9:00 AM – 9:20 AM Trip completed\":\n      - text: Outbound\n      - generic: ↗\n      - generic: Riverside Community Center\n      - generic: 9:00 AM – 9:20 AM\n      - generic: Trip completed\n    - button \"Return Maple Street home 5:00 PM – 5:30 PM Pickup delayed\" [pressed]:\n      - text: Return\n      - generic: ↙\n      - generic: Maple Street home\n      - generic: 5:00 PM – 5:30 PM\n      - generic: Pickup delayed\n    - strong: One day. Two directions.\n    - paragraph: Your original pickup window stays visible, even when an estimate changes.\n  - region \"Your pickup details\":\n    - paragraph: RETURN PICKUP\n    - heading \"Your pickup details\" [level=2]\n    - generic: RC-105\n    - generic: Pickup\n    - strong: Riverside Community Center\n    - generic: Destination\n    - strong: Maple Street home\n    - generic: Original scheduled pickup window\n    - strong: 5:00 PM – 5:30 PM\n    - generic: Latest estimated arrival\n    - strong: 5:45 PM\n    - generic: Pickup delayed\n    - paragraph: Later than your original pickup window. See the latest notice below.\n    - text: Vehicle\n    - strong: Accessible van 18\n    - text: Vehicle status\n    - strong: On the way\n    - separator\n    - paragraph:\n      - text: Estimate updated at\n      - strong: 4:50 PM\n      - text: · Eastern\n      - text: Both the estimate and the service time are simulated.\n  - region \"Trip updates\":\n    - heading \"Trip updates\" [level=2]\n    - generic: \"1\"\n    - article:\n      - generic: Acknowledged\n      - generic: Identified 4:50 PM\n      - heading \"Your pickup is delayed\" [level=3]\n      - paragraph:\n        - text: Return trip · Recorded estimated arrival 5:45 PM.\n        - text: Original window 5:00 PM – 5:30 PM.\n      - paragraph: Discovery before window end. Window end 5:30 PM.\n      - paragraph: Delivery recorded at or after window end · follow-up needed. Recorded delivery is not proof of acknowledgement or understanding.\n      - paragraph:\n        - text: Phone · simulated channel\n        - text: Acknowledged\n      - list:\n        - strong: SMS · attempt 1\n        - text: Sent 4:50 PM\n        - text: Delivered not recorded\n        - text: Acknowledged not recorded\n        - text: Unreachable 4:50 PM\n        - strong: Phone · attempt 2\n        - text: Sent 4:50 PM\n        - text: Delivered 5:30 PM\n        - text: Acknowledged 5:35 PM\n        - text: Unreachable not recorded\n      - button \"Update acknowledged\" [disabled] [active]\n  - region \"Need a different plan?\":\n    - heading \"Need a different plan?\" [level=2]\n    - paragraph: If the revised time will not work, let dispatch know. This does not change your ride automatically.\n    - generic: Message to dispatch\n    - textbox \"Message to dispatch\"\n    - generic: 1–500 characters · for your return trip\n    - button \"Send demo request\"\n  - generic \"Demo controls & sample scenarios\"\n  - paragraph: Replace the fictional session with a sample case. No message is sent outside this demo.\n  - button \"Reset normal trips\"\n  - button \"Load early delay\"\n  - button \"Load late discovery\"\n  - button \"Load unknown ETA\"\n  - button \"Load elapsed ETA\"\n  - button \"Load late delivery\"\n  - paragraph: Saved within this browser profile and site only. Open this URL in another tab to compare rider and dispatch views. Different devices have separate sessions.\n- status: \"Simulated notice outcome recorded: acknowledged.\"\n- contentinfo:\n  - generic: RideClear / A3 V2\n  - generic: Same-browser shared demo · revision 61\n  - generic: Estimates are simulated, not a pickup guarantee.",
+    "pass": true
+  },
+  {
+    "check": "FR-017 elapsed warning and no false recovery for elapsed update",
+    "riderSnapshot": "- link \"Skip to trip information\":\n  - /url: \"#main\"\n- banner:\n  - link \"RideClear home\":\n    - /url: ./\n    - text: RideClear\n    - generic: Your ride, clearly.\n  - group \"Demo view\":\n    - button \"Rider view\" [pressed]\n    - button \"Dispatch view\"\n  - generic: Prototype V2\n- strong: Demo service\n- generic: Fictional trips · simulated messages · no real ride changes\n- main:\n  - paragraph: SATURDAY, NOVEMBER 7\n  - heading \"Your rides today\" [level=1]\n  - paragraph: Know your pickup time. Stay informed if it changes.\n  - generic: Demo service time · Eastern\n  - strong: 5:35 PM\n  - navigation \"Today's trip legs\":\n    - paragraph: TODAY'S TRIPS\n    - button \"Outbound Riverside Community Center 9:00 AM – 9:20 AM Estimate needs updating\":\n      - text: Outbound\n      - generic: ↗\n      - generic: Riverside Community Center\n      - generic: 9:00 AM – 9:20 AM\n      - generic: Estimate needs updating\n    - button \"Return Maple Street home 5:00 PM – 5:30 PM Estimate needs updating\" [pressed]:\n      - text: Return\n      - generic: ↙\n      - generic: Maple Street home\n      - generic: 5:00 PM – 5:30 PM\n      - generic: Estimate needs updating\n    - strong: One day. Two directions.\n    - paragraph: Your original pickup window stays visible, even when an estimate changes.\n  - region \"Your pickup details\":\n    - paragraph: RETURN PICKUP\n    - heading \"Your pickup details\" [level=2]\n    - generic: RC-105\n    - generic: Pickup\n    - strong: Riverside Community Center\n    - generic: Destination\n    - strong: Maple Street home\n    - generic: Original scheduled pickup window\n    - strong: 5:00 PM – 5:30 PM\n    - generic: Last recorded estimated arrival\n    - strong: 5:15 PM\n    - generic: Estimate needs updating\n    - paragraph: The recorded estimate has passed. Arrival is not confirmed. Contact dispatch for a new estimate.\n    - text: Vehicle\n    - strong: Accessible van 18\n    - text: Vehicle status\n    - strong: Scheduled\n    - separator\n    - paragraph:\n      - text: Estimate updated at\n      - strong: 8:40 AM\n      - text: · Eastern\n      - text: Both the estimate and the service time are simulated.\n  - region \"Trip updates\":\n    - heading \"Trip updates\" [level=2]\n    - generic: \"0\"\n    - strong: No trip updates yet.\n    - paragraph: A change to your pickup information will appear here. You can always check the latest estimate.\n  - region \"Need a different plan?\":\n    - heading \"Need a different plan?\" [level=2]\n    - paragraph: If the revised time will not work, let dispatch know. This does not change your ride automatically.\n    - generic: Message to dispatch\n    - textbox \"Message to dispatch\"\n    - generic: 1–500 characters · for your return trip\n    - button \"Send demo request\"\n  - generic \"Demo controls & sample scenarios\"\n  - paragraph: Replace the fictional session with a sample case. No message is sent outside this demo.\n  - button \"Reset normal trips\"\n  - button \"Load early delay\"\n  - button \"Load late discovery\"\n  - button \"Load unknown ETA\"\n  - button \"Load elapsed ETA\" [active]\n  - button \"Load late delivery\"\n  - paragraph: Saved within this browser profile and site only. Open this URL in another tab to compare rider and dispatch views. Different devices have separate sessions.\n- status: Sample scenario loaded. Previous fictional records were replaced.\n- contentinfo:\n  - generic: RideClear / A3 V2\n  - generic: Same-browser shared demo · revision 62\n  - generic: Estimates are simulated, not a pickup guarantee.",
+    "before": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "view-dispatch",
+      "footer": "Same-browser shared demo · revision 62",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 62,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 63",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 5:35 PM\n\nYour arrival estimate needs an update\n\nReturn trip · Recorded estimated arrival 5:20 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 5:35 PM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 63,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true
+  },
+  {
+    "check": "R-01 original windows and leg distinctions preserved in all recorded fixture workflows",
+    "pass": true
+  }
+]

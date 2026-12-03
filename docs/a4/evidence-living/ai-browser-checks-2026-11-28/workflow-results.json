@@ -1,0 +1,2838 @@
+[
+  {
+    "fixture": "F1",
+    "path": "adopt",
+    "name": "F1",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 1",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 1,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 2",
+      "height": 720,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 2,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 2",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 2,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "preview": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Previewing latest saved values from revision 2. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 2",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 2,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "No change saved: these values already match the latest saved version (revision 2). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 2",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 2,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 2",
+      "height": 720,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 2,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F2",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 3",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 3,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 4",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 4,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 4",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 4,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keep",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 4.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Keeping your draft for revision 4. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 4",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 4,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 5",
+      "height": 900,
+      "noticeCount": 2,
+      "noticeText": "Communication record\n2\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN2 · Return\nsent\n\nCreated 8:45 AM\n\nYour estimate is back within the window\n\nReturn trip · Recorded estimated arrival 5:25 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 5,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 5",
+      "height": 900,
+      "noticeCount": 2,
+      "noticeText": "Communication record\n2\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN2 · Return\nsent\n\nCreated 8:45 AM\n\nYour estimate is back within the window\n\nReturn trip · Recorded estimated arrival 5:25 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 5,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F2",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 6",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 6,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 7",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 7,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 7",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 7,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "reverse",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "preview": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Previewing latest saved values from revision 7. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 7",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 7,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 7.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Keeping your draft for revision 7. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 7",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 7,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2
+  },
+  {
+    "name": "F2",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 8",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 8,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 9",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 9,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 9",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 9,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "adopt",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Previewing latest saved values from revision 9. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 9",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 9,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "No change saved: these values already match the latest saved version (revision 9). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 9",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 9,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 9",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 9,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F3",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 10",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 10,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 11",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 11,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 11",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 11,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keep",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 11.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Keeping your draft for revision 11. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 11",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 11,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 12",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 12,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 12",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 12,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F3",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 13",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 13,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 14",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 14,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 14",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 14,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "reverse",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "preview": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Previewing latest saved values from revision 14. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 14",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 14,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 14.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Keeping your draft for revision 14. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 14",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 14,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2
+  },
+  {
+    "name": "F3",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 15",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 15,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 16",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 16,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 16",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 16,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "adopt",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "Estimate unavailable"
+        ],
+        [
+          "Vehicle status",
+          "On the way Different",
+          "Scheduled"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Previewing latest saved values from revision 16. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 16",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 16,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "No change saved: these values already match the latest saved version (revision 16). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 16",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 16,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 16",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 16,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F4",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 17",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 17,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 18",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 18,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 18",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 18,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keep",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 18.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Keeping your draft for revision 18. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 18",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 18,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 19",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 19,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 19",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 19,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F4",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 20",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 20,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 21",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 21,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 21",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 21,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "reverse",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "preview": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Previewing latest saved values from revision 21. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 21",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 21,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 21.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Keeping your draft for revision 21. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 21",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 21,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2
+  },
+  {
+    "name": "F4",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 22",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 22,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 23",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 23,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 23",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 23,
+      "status": "scheduled",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "adopt",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:20 PM Different",
+          "5:15 PM"
+        ],
+        [
+          "Vehicle status",
+          "Scheduled Different",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Previewing latest saved values from revision 23. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 23",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 23,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "No change saved: these values already match the latest saved version (revision 23). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 23",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 23,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:15",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 23",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 23,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 24",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 24,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 25",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 25,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 25",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 25,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keep",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 25.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Keeping your draft for revision 25. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 25",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 25,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 26",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 26,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 26",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 26,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 27",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 27,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 28",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 28,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 28",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 28,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "reverse",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "preview": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Previewing latest saved values from revision 28. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 28",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 28,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 28.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Keeping your draft for revision 28. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 28",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 28,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 29",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 29,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 30",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 30,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 30",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 30,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "adopt",
+    "method": "AI browser automation through real form controls",
+    "reviewOpeningActivations": 0,
+    "reentry": 0,
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Previewing latest saved values from revision 30. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 30",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 30,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "No change saved: these values already match the latest saved version (revision 30). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 30",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 30,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerAfter": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 30",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 30,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "decisionActivations": 2,
+    "pass": true
+  },
+  {
+    "name": "F1",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 31",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 31,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 32",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 32,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 32",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 32,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "path": "keyboard keep",
+    "routeToChoice": [
+      "edit-eta",
+      "review-latest",
+      "review-keep"
+    ],
+    "choice": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 32.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Keeping your draft for revision 32. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 32",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 32,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "routeToSave": [
+      "review-keep",
+      "review-latest",
+      "edit-eta",
+      "edit-eta",
+      "edit-eta",
+      "edit-status",
+      "driver-accepted",
+      "save-trip"
+    ],
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 33",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 33,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "pass": true,
+    "decisionActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F1",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 34",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 34,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 35",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 35,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 35",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 35,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "path": "keyboard reverse",
+    "method": "AI setup through UI; counted review path uses only Tab/Shift+Tab/Space/Enter",
+    "routes": [
+      [
+        "edit-eta",
+        "review-latest"
+      ],
+      [
+        "review-latest",
+        "review-keep"
+      ]
+    ],
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Previewing latest saved values from revision 35. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 35",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 35,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 35.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Keeping your draft for revision 35. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 35",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 35,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F1",
+    "draft": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 36",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 36,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 37",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 37,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "comparison": {
+      "accepted": false,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:15",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "edit-eta",
+      "footer": "Same-browser shared demo · revision 37",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 37,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "path": "keyboard adopt",
+    "method": "AI setup through UI; counted review path uses only Tab/Shift+Tab/Space/Enter",
+    "routes": [
+      [
+        "edit-eta",
+        "review-latest"
+      ],
+      [
+        "review-latest",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "edit-status",
+        "driver-accepted",
+        "save-trip"
+      ]
+    ],
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "9:15 AM Different",
+          "9:18 AM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Not checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "Previewing latest saved values from revision 37. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 37",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 37,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "09:18",
+      "feedback": "No change saved: these values already match the latest saved version (revision 37). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 37",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 37,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 9:00 AM – 9:20 AM stays fixed."
+    },
+    "pass": true,
+    "decisionActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 38",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 38,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 39",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 39,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 39",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 39,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keyboard keep",
+    "method": "AI setup through UI; counted review path uses only Tab/Shift+Tab/Space/Enter",
+    "routes": [
+      [
+        "driver-accepted",
+        "edit-status",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "review-latest",
+        "review-keep"
+      ],
+      [
+        "review-keep",
+        "review-latest",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "edit-status",
+        "driver-accepted",
+        "save-trip"
+      ]
+    ],
+    "choice": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 39.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Keeping your draft for revision 39. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 39",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 39,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 40",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nCreated 8:45 AM\n\nYour arrival estimate is unavailable\n\nReturn trip · No estimate was recorded.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 40,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "decisionActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 41",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 41,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 42",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 42,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 42",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 42,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keyboard reverse",
+    "method": "AI setup through UI; counted review path uses only Tab/Shift+Tab/Space/Enter",
+    "routes": [
+      [
+        "driver-accepted",
+        "edit-status",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "review-latest"
+      ],
+      [
+        "review-latest",
+        "review-keep"
+      ]
+    ],
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Previewing latest saved values from revision 42. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 42",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 42,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 42.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Keeping your draft for revision 42. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 42",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 42,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "exploratoryActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F5",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 43",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 43,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 44",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 44,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 44",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 44,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "keyboard adopt",
+    "method": "AI setup through UI; counted review path uses only Tab/Shift+Tab/Space/Enter",
+    "routes": [
+      [
+        "driver-accepted",
+        "edit-status",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "review-latest"
+      ],
+      [
+        "review-latest",
+        "edit-eta",
+        "edit-eta",
+        "edit-eta",
+        "edit-status",
+        "driver-accepted",
+        "save-trip"
+      ]
+    ],
+    "choice": {
+      "accepted": false,
+      "choiceText": "Previewing the latest saved values in the form. Your original draft is kept; choose “Keep my draft” to return to it. Driver acceptance is unchecked because it is not part of the saved record.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "Estimate unavailable Different",
+          "5:20 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "Previewing latest saved values from revision 44. Your draft is kept; nothing is saved yet.",
+      "focus": "review-latest",
+      "footer": "Same-browser shared demo · revision 44",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 44,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:20",
+      "feedback": "No change saved: these values already match the latest saved version (revision 44). No notice was created.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 44",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 44,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true,
+    "decisionActivations": 2,
+    "reentry": 0
+  },
+  {
+    "name": "F2",
+    "draft": {
+      "accepted": true,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Sample scenario loaded. Previous fictional records were replaced.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 45",
+      "height": 900,
+      "noticeCount": 0,
+      "noticeText": "Communication record\n0\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nNo communication events yet. Save a delayed estimate or send an accepted-change notice.",
+      "revision": 45,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peer": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:40",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 46",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 46,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "comparison": {
+      "accepted": true,
+      "choiceText": "No choice yet. Saving is blocked until you choose which values to save.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Another view saved a newer version. Compare it with your unsaved draft, then choose which values to save.",
+      "focus": "driver-accepted",
+      "footer": "Same-browser shared demo · revision 46",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 46,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "path": "race after reviewed choice",
+    "choice": {
+      "accepted": true,
+      "choiceText": "Keeping your draft. Save pickup update submits it against revision 46.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:40 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Keeping your draft for revision 46. Nothing is saved until you choose Save pickup update.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 46",
+      "height": 900,
+      "noticeCount": 1,
+      "noticeText": "Communication record\n1\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 46,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "peerSecond": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:50",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 47",
+      "height": 900,
+      "noticeCount": 2,
+      "noticeText": "Communication record\n2\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN2 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:50 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 47,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "rejected": {
+      "accepted": true,
+      "choiceText": "Your earlier choice was made for revision 46, but revision 47 is now saved. Compare again and choose before saving.",
+      "comparison": [
+        [
+          "Estimated arrival",
+          "5:25 PM Different",
+          "5:50 PM"
+        ],
+        [
+          "Vehicle status",
+          "On the way",
+          "On the way"
+        ],
+        [
+          "Driver accepted (simulated)",
+          "Checked",
+          "Not part of the saved record"
+        ]
+      ],
+      "error": "The data changed in another view. Review the latest values and try again. Your draft and your choice are kept. Compare the newest saved values and choose again before saving.",
+      "eta": "17:25",
+      "feedback": "The data changed in another view. Review the latest values and try again. Your draft and your choice are kept. Compare the newest saved values and choose again before saving.",
+      "focus": "review-keep",
+      "footer": "Same-browser shared demo · revision 47",
+      "height": 900,
+      "noticeCount": 2,
+      "noticeText": "Communication record\n2\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN2 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:50 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 47,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "after": {
+      "accepted": false,
+      "comparison": [],
+      "error": "",
+      "eta": "17:25",
+      "feedback": "Pickup information saved. Any new notice is visible in the communication record.",
+      "focus": "save-trip",
+      "footer": "Same-browser shared demo · revision 48",
+      "height": 900,
+      "noticeCount": 3,
+      "noticeText": "Communication record\n3\n\nDelivery outcomes below are explicitly simulated. Sending is not proof that the rider received a message.\n\nN3 · Return\nsent\n\nCreated 8:45 AM\n\nYour estimate is back within the window\n\nReturn trip · Recorded estimated arrival 5:25 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN2 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:50 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable\nN1 · Return\nsent\n\nIdentified 8:45 AM\n\nYour pickup is delayed\n\nReturn trip · Recorded estimated arrival 5:40 PM.\nOriginal window 5:00 PM – 5:30 PM.\n\nDiscovery before window end. Window end 5:30 PM.\n\nDelivery not yet recorded · before-window deadline pending. Recorded delivery is not proof of acknowledgement or understanding.\n\nSMS · attempt 1\nSent 8:45 AM\nDelivered not recorded\nAcknowledged not recorded\nUnreachable not recorded\nMark delivered\nMark unreachable",
+      "revision": 48,
+      "status": "en-route",
+      "width": 1280,
+      "window": "Original window 5:00 PM – 5:30 PM stays fixed."
+    },
+    "pass": true
+  }
+]
