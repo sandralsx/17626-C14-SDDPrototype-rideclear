@@ -1,0 +1,438 @@
+{
+  "check": "AC-3",
+  "fixture": "F5",
+  "route": "keyboard",
+  "warningText": "Saved data changed while you were editing",
+  "reversible": true,
+  "previewCorrect": true,
+  "acceptNotInvented": true,
+  "restored": true,
+  "noWritesBeforeDecision": true,
+  "adoptActivations": 2,
+  "adoptCorrect": true,
+  "expectedByV2Rules": {
+    "noop": true,
+    "revision": 2,
+    "notices": 0
+  },
+  "noopKept": true,
+  "noError": true,
+  "verdict": "target",
+  "problems": [],
+  "previewSteps": [
+    {
+      "tag": "use latest (preview)",
+      "ok": true,
+      "spec": {
+        "selector": "#review-choice-latest"
+      },
+      "keyboard": {
+        "found": true,
+        "route": [
+          "Shift+Tab→button#review-choice-latest[Use latest saved values]"
+        ]
+      },
+      "focusAfter": "button#review-choice-latest[Use latest saved values]"
+    },
+    {
+      "tag": "return to original draft",
+      "ok": true,
+      "spec": {
+        "selector": "#review-choice-draft"
+      },
+      "keyboard": {
+        "found": true,
+        "route": [
+          "Shift+Tab→button#review-choice-draft[Keep my draft]"
+        ]
+      },
+      "focusAfter": "button#review-choice-draft[Keep my draft]"
+    }
+  ],
+  "adoptSteps": [
+    {
+      "tag": "use latest",
+      "ok": true,
+      "spec": {
+        "selector": "#review-choice-latest"
+      },
+      "keyboard": {
+        "found": true,
+        "route": [
+          "Shift+Tab→button#review-choice-latest[Use latest saved values]"
+        ]
+      },
+      "focusAfter": "button#review-choice-latest[Use latest saved values]"
+    },
+    {
+      "tag": "save",
+      "ok": true,
+      "spec": {
+        "selector": "#save-trip"
+      },
+      "keyboard": {
+        "found": true,
+        "route": [
+          "Tab→input#edit-eta[17:20]",
+          "Tab→input#edit-eta[17:20]",
+          "Tab→input#edit-eta[17:20]",
+          "Tab→input#driver-accepted[on]",
+          "Tab→button#save-trip[Save pickup update]"
+        ]
+      },
+      "focusAfter": "button#save-trip[Save pickup update]"
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "after warning",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Choose which values to use before saving. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Choose which values to use before saving.",
+      "fields": {
+        "eta": "",
+        "status": "en-route",
+        "accept": true
+      },
+      "buttons": [
+        {
+          "id": "review-choice-draft",
+          "name": "Keep my draft",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "review-choice-latest",
+          "name": "Use latest saved values",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "input#edit-eta[]",
+      "focusOnBody": false,
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 0,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1040,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    {
+      "label": "preview latest",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows the latest saved values. To change the estimate or status, go back to your draft. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows the latest saved values. To change the estimate or status, go back to your draft.",
+      "fields": {
+        "eta": "17:20",
+        "status": "en-route",
+        "accept": false
+      },
+      "buttons": [
+        {
+          "id": "review-choice-draft",
+          "name": "Keep my draft",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "review-choice-latest",
+          "name": "Use latest saved values",
+          "disabled": false,
+          "pressed": "true"
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "button#review-choice-latest[Use latest saved values]",
+      "focusOnBody": false,
+      "feedback": "Previewing the latest saved values. Your draft is kept until you save.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 0,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1040,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    {
+      "label": "returned to draft",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Save when ready. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Save when ready.",
+      "fields": {
+        "eta": "",
+        "status": "en-route",
+        "accept": true
+      },
+      "buttons": [
+        {
+          "id": "review-choice-draft",
+          "name": "Keep my draft",
+          "disabled": false,
+          "pressed": "true"
+        },
+        {
+          "id": "review-choice-latest",
+          "name": "Use latest saved values",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "button#review-choice-draft[Keep my draft]",
+      "focusOnBody": false,
+      "feedback": "Your draft is kept. Save when ready.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 0,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1040,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    {
+      "label": "after warning",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Choose which values to use before saving. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "Saved data changed while you were editing | Your draft | (not saved) | Latest saved | (revision 2) | Estimated arrival | Estimate unavailable | 5:20 PM | Vehicle status | On the way | On the way | Driver acceptance | Checked | Not stored | Keep my draft | Use latest saved values | The form shows your draft. Choose which values to use before saving.",
+      "fields": {
+        "eta": "",
+        "status": "en-route",
+        "accept": true
+      },
+      "buttons": [
+        {
+          "id": "review-choice-draft",
+          "name": "Keep my draft",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "review-choice-latest",
+          "name": "Use latest saved values",
+          "disabled": false,
+          "pressed": "false"
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "input#edit-eta[]",
+      "focusOnBody": false,
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 0,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1040,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    {
+      "label": "after adopt and save",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "fields": {
+        "eta": "17:20",
+        "status": "en-route",
+        "accept": false
+      },
+      "buttons": [
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "button#save-trip[Save pickup update]",
+      "focusOnBody": false,
+      "feedback": "These values were already saved. No update or notice was created.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 0,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1040,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    }
+  ],
+  "screens": [
+    "screens/AC3-F5-keyboard-preview-0-after-warning.png",
+    "screens/AC3-F5-keyboard-preview-1-latest.png",
+    "screens/AC3-F5-keyboard-preview-2-returned.png",
+    "screens/AC3-F5-keyboard-adopt-0-after-warning.png",
+    "screens/AC3-F5-keyboard-adopt-1-after-save.png"
+  ]
+}

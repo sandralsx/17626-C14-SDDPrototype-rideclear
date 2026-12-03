@@ -1,0 +1,180 @@
+{
+  "check": "AC-2",
+  "fixture": "F2",
+  "route": "pointer",
+  "warningText": "The demo data changed. Review fresh values before saving.",
+  "activations": 1,
+  "reEnteredFields": 0,
+  "savedDraft": false,
+  "expectedByV2Rules": {
+    "noop": false,
+    "revision": 3,
+    "notices": 2,
+    "lastNoticeKind": "recovery",
+    "trip": {
+      "id": "return",
+      "eta": 1045,
+      "status": "en-route",
+      "windowStart": 1020,
+      "windowEnd": 1050
+    }
+  },
+  "matchesRules": false,
+  "windowsKept": true,
+  "peerViewAgrees": false,
+  "focusOk": true,
+  "verdict": "fail",
+  "problems": [],
+  "steps": [
+    {
+      "tag": "save",
+      "ok": true,
+      "spec": {
+        "selector": "#save-trip"
+      },
+      "keyboard": null,
+      "focusAfter": "input#edit-eta[17:25]"
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "after warning",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | The demo data changed. Review fresh values before saving. | Refresh this form | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | The demo data changed. Review fresh values before saving. | Refresh this form | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "fields": {
+        "eta": "17:25",
+        "status": "en-route",
+        "accept": true
+      },
+      "buttons": [
+        {
+          "id": null,
+          "name": "Refresh this form",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "input#edit-eta[17:25]",
+      "focusOnBody": false,
+      "feedback": "Trip information updated in another view. Review any unsaved form before saving.",
+      "feedbackIsError": false,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 1,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1060,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    {
+      "label": "after save",
+      "editorText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | The demo data changed. Review fresh values before saving. | Refresh this form | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | The data changed in another view. Review the latest values and try again. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "compareText": "RETURN TRIP | Update pickup information | Original window | 5:00 PM – 5:30 PM | stays fixed. | The demo data changed. Review fresh values before saving. | Refresh this form | Estimated arrival · Eastern | Leave blank if no estimate is available. | Vehicle status | Driver accepted this pickup-information change | (simulated) | A predicted delay triggers its own notice, even without driver acceptance. | The data changed in another view. Review the latest values and try again. | Save pickup update | Send change notice | Demo service time · Eastern | Move forward to test when a delay is identified. | Set demo time | Rider's preferred channel | Save channel preference",
+      "fields": {
+        "eta": "17:25",
+        "status": "en-route",
+        "accept": true
+      },
+      "buttons": [
+        {
+          "id": null,
+          "name": "Refresh this form",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-trip",
+          "name": "Save pickup update",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "send-change",
+          "name": "Send change notice",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "set-clock",
+          "name": "Set demo time",
+          "disabled": false,
+          "pressed": null
+        },
+        {
+          "id": "save-channel",
+          "name": "Save channel preference",
+          "disabled": false,
+          "pressed": null
+        }
+      ],
+      "focus": "input#edit-eta[17:25]",
+      "focusOnBody": false,
+      "feedback": "The data changed in another view. Review the latest values and try again.",
+      "feedbackIsError": true,
+      "footer": "Same-browser shared demo · revision 2",
+      "revision": 2,
+      "notices": 1,
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1060,
+          "status": "en-route",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    }
+  ],
+  "peerView": {
+    "eta": "17:40",
+    "status": "en-route",
+    "accept": false
+  },
+  "screens": [
+    "screens/AC2-F2-pointer-0-after-warning.png",
+    "screens/AC2-F2-pointer-1-after-save.png"
+  ]
+}

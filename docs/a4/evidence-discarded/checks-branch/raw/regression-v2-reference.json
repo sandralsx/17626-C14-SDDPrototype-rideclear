@@ -1,0 +1,109 @@
+{
+  "FR-004 contact request is reviewed without rescheduling": {
+    "observed": {
+      "requestFeedback": "Demo request received. Dispatch can review it; your schedule has not changed.",
+      "reviewFeedback": "Request marked reviewed. The trip schedule is unchanged.",
+      "requests": [
+        {
+          "reviewed": true,
+          "message": "Please call when the van is close."
+        }
+      ],
+      "trips": [
+        {
+          "id": "outbound",
+          "eta": 550,
+          "status": "en-route",
+          "windowStart": 540,
+          "windowEnd": 560
+        },
+        {
+          "id": "return",
+          "eta": 1035,
+          "status": "scheduled",
+          "windowStart": 1020,
+          "windowEnd": 1050
+        }
+      ]
+    },
+    "problems": []
+  },
+  "FR-005 direct save after a peer update never overwrites silently": {
+    "observed": {
+      "revisionAfterPeer": 2,
+      "revisionAfterDirectSave": 2,
+      "savedEtaAfterDirectSave": 558,
+      "draftFieldsAfterDirectSave": {
+        "eta": "09:15",
+        "status": "en-route",
+        "accept": false
+      },
+      "persistedAfterReload": true
+    },
+    "problems": []
+  },
+  "FR-008 simulated outcomes and retry keep separate attempt history": {
+    "observed": {
+      "delivered": true,
+      "acknowledged": true,
+      "firstNotice": [
+        {
+          "kind": "delay",
+          "attempts": [
+            {
+              "outcome": "acknowledged",
+              "sent": 1010,
+              "delivered": 1010,
+              "ack": 1010
+            }
+          ]
+        }
+      ],
+      "unreachable": true,
+      "retried": true,
+      "retryNotice": [
+        {
+          "kind": "delay",
+          "attempts": [
+            {
+              "outcome": "unreachable",
+              "channel": "sms",
+              "unreachable": 1010
+            },
+            {
+              "outcome": "sent",
+              "channel": "sms",
+              "unreachable": null
+            }
+          ]
+        }
+      ],
+      "historyText": true
+    },
+    "problems": []
+  },
+  "FR-017 elapsed estimate is flagged and not treated as arrival": {
+    "observed": {
+      "elapsedMessage": true,
+      "lastRecordedLabel": true
+    },
+    "problems": []
+  },
+  "FR-018 delivery timing is reported truthfully": {
+    "observed": {
+      "lateDeliveryLabel": true,
+      "notProof": true,
+      "discoveryLine": true
+    },
+    "problems": []
+  },
+  "FR-019 acknowledgement keeps keyboard focus and repeats as a no-op": {
+    "observed": {
+      "ackButton": true,
+      "focusStaysOnAck": true,
+      "nextTabTarget": "contact-message",
+      "repeatIsNoop": true
+    },
+    "problems": []
+  }
+}
