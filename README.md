@@ -22,7 +22,7 @@ The selected change request is **A4-CR-1: draft-aware concurrent editing**. The 
 | --- | --- | --- | --- |
 | Shuxin Liu | [Living spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-living-liushuxin) | [Evidence](docs/a4/evidence-living.md) · [Screenshots and records](docs/a4/evidence-living/README.md) | [Living logs: 3 JSONL files](docs/a4/session-logs-living/README.md) |
 | Jiashen Du | [Accumulated changes](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-accumulated-alt-js) | [Evidence](docs/a4/evidence-accumulated.md) | [Accumulated logs](docs/a4/session-logs-accumulated/) |
-| Qingyuan Yao | [Discarded spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-discarded-qingyuan) | Step 5 evidence not yet present on the default branch | Session logs not yet present on the default branch |
+| Qingyuan Yao | [Discarded spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-discarded-qingyuan) | [Evidence](docs/a4/evidence-discarded.md) · [Check results](docs/a4/evidence-discarded/checks-branch/summary.md) | [Discarded logs: 5 JSONL files](docs/a4/session-logs-discarded/) |
 
 Shared materials: [Change request analysis](docs/a4/analysis.md), [quality requirement, acceptance criteria and V2 baseline](docs/a4/quality-requirement.md), [baseline evidence](docs/a4/baseline-evidence/README.md), [A4 goal model](docs/a4/goal-model-a4.md), and the [official starter kit](a4-kit/README.md).
 
