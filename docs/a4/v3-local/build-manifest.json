@@ -1,0 +1,37 @@
+{
+  "prototype": "V3",
+  "status": "prepared-local-only",
+  "branch": "a4-living-liushuxin",
+  "source_commit": "1493d55fe508bb1547ac441f24472b3ca5015da2",
+  "evaluated_implementation_commit": "6b2e2e51d278727241110493c1dfc93259032580",
+  "application_modified": false,
+  "public_url": null,
+  "static_directory": "dist/v3",
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 3546,
+      "sha256": "d4c6f0cb05a8f0583a1ce854c1f4469e7974563b73606ac44d55209706fc4f79"
+    },
+    {
+      "file": "styles.css",
+      "bytes": 13765,
+      "sha256": "d44a1dae65e5f93fd5c1abd9996f51845459610e6e6e57f6e6ed9d023a7107c1"
+    },
+    {
+      "file": "domain.js",
+      "bytes": 12564,
+      "sha256": "fe4aeb160313ba51e19ba8cef682bff4a6a2215c175e2af9667b0738bb98de3a"
+    },
+    {
+      "file": "store.js",
+      "bytes": 3192,
+      "sha256": "c618eaed5eaa7c285d89d5ae588dec3ae663294d76b9911a74cc004371af83f5"
+    },
+    {
+      "file": "app.js",
+      "bytes": 26558,
+      "sha256": "94a9fd5f0789d4dccee3b708e55555b8dafacb19583f904792307cae2c29657c"
+    }
+  ]
+}

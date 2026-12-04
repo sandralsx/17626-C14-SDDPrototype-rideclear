@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "mode": "local-only",
+  "node_version": "v24.22.3",
+  "source_commit": "1493d55fe508bb1547ac441f24472b3ca5015da2",
+  "automated_tests": {
+    "executed_on_selected_source": true,
+    "passed": 34,
+    "failed": 0
+  },
+  "http_assets": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "source_hash_matches": true,
+      "evaluated_implementation_matches": true
+    },
+    {
+      "file": "styles.css",
+      "status": 200,
+      "source_hash_matches": true,
+      "evaluated_implementation_matches": true
+    },
+    {
+      "file": "domain.js",
+      "status": 200,
+      "source_hash_matches": true,
+      "evaluated_implementation_matches": true
+    },
+    {
+      "file": "store.js",
+      "status": 200,
+      "source_hash_matches": true,
+      "evaluated_implementation_matches": true
+    },
+    {
+      "file": "app.js",
+      "status": 200,
+      "source_hash_matches": true,
+      "evaluated_implementation_matches": true
+    }
+  ],
+  "ui_evidence": "Existing Living Step 5 evidence reused; no new browser acceptance run.",
+  "published": false,
+  "public_url": null
+}

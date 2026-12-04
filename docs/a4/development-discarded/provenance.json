@@ -1,0 +1,25 @@
+{
+  "source_commit": "dabd9dd2e1f8ebc12eb0ece9dd61f470822ce788",
+  "source_branch": "a4-discarded-qingyuan",
+  "copied_without_content_changes": true,
+  "files": [
+    {
+      "path": "specs/001-draft-aware-editing/verification.md",
+      "copy": "verification.md",
+      "sha256": "eabdea9d3b94bf836821596d5c192b6bf2cf57ac62a3bd08663d38178897eaf3"
+    },
+    {
+      "path": "specs/001-draft-aware-editing/research.md",
+      "copy": "research.md",
+      "sha256": "e5b078105ebb7ad633a64ffdb138c795f2d15fb1f80f7b29fc10e0aa88de4df1"
+    }
+  ],
+  "initial_collection_context": "Collected before personal Step 5 upload 08e3f56; missing list below is historical, not current.",
+  "missing_from_reviewed_uploads_at_initial_collection": [
+    "personal Step 5 evidence",
+    "fresh-session probe",
+    "raw session logs",
+    "personal time and intervention record"
+  ],
+  "subsequent_personal_evidence_commit": "08e3f56"
+}

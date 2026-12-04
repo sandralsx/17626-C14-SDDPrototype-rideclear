@@ -16,17 +16,38 @@ The assignment submits one repository URL. The technical components are preserve
 
 ## Assignment 4
 
-The selected change request is **A4-CR-1: draft-aware concurrent editing**. The selected continuation branch is **Living spec**. Implementation work remains on the separate mode branches; the default branch collects the group documents, evaluation evidence and original session logs.
+**Material update, 2026-12-04:** selected request **A4-CR-1**; selected
+continuation branch **Living spec**. V3 is built and checked locally, the selected
+branch's RTM is extended, and all three members' evidence and original session
+logs are available. The Learning Log uses the exact version supplied by Shuxin Liu
+for this update. V3 has not yet been published as a public website.
 
-| Member | Mode and implementation branch | Evaluation evidence | Raw Claude Code session logs |
+| Required component | Navigation / actual state |
+| --- | --- |
+| 1. Mode branches | [Shuxin Liu: Living](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-living-liushuxin) · [Jiashen Du: Accumulated](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-accumulated-alt-js) · [Qingyuan Yao: Discarded](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-discarded-qingyuan) |
+| 2. Prototype V3 URL | **Not yet deployed.** [V3 source, local build, validation and publication instructions](docs/a4/v3-local/README.md). [V2 remains deployed](https://rideclear-a3-v2-shuxin-20261107.tomato-star.chatgpt.site). |
+| 3. Change Request Analysis | [Analysis, comparison, ranking and request selection](docs/a4/analysis.md) · [A4 goal-model overlay](docs/a4/goal-model-a4.md) |
+| 4. Quality Requirement and Evidence | [Shared quality requirement, three ACs and baseline](docs/a4/quality-requirement.md) · [baseline records](docs/a4/baseline-evidence/README.md). All three members' records are linked below. |
+| 5. Traceability Matrix | [Selected Living V3 RTM](docs/traceability-v3.md) · [CSV](docs/traceability-v3.csv). [Historical V2 RTM](docs/traceability-v2.md) remains unchanged. |
+| 6. Learning Log | [User-supplied Learning Log](docs/a4/learning-log-a4.md). The Qingyuan member subsection is still empty, and its comparison text has not yet been updated for the newly uploaded Discarded evidence. The supplied text is preserved rather than rewritten in this update. |
+
+### Roles and Responsibilities: Assignment 4
+
+| Member | Mode and recorded contribution | Evidence | Original Claude transcripts |
 | --- | --- | --- | --- |
-| Shuxin Liu | [Living spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-living-liushuxin) | [Evidence](docs/a4/evidence-living.md) · [Screenshots and records](docs/a4/evidence-living/README.md) | [Living logs: 3 JSONL files](docs/a4/session-logs-living/README.md) |
-| Jiashen Du | [Accumulated changes](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-accumulated-alt-js) | [Evidence](docs/a4/evidence-accumulated.md) | [Accumulated logs](docs/a4/session-logs-accumulated/) |
-| Qingyuan Yao | [Discarded spec](https://github.com/sandralsx/17626-C14-SDDPrototype-rideclear/tree/a4-discarded-qingyuan) | [Evidence](docs/a4/evidence-discarded.md) · [Check results](docs/a4/evidence-discarded/checks-branch/summary.md) | [Discarded logs: 5 JSONL files](docs/a4/session-logs-discarded/) |
+| Shuxin Liu | Living: shared analysis/quality preparation, specification review, supervision of consolidation and implementation, evaluation records and continuation coordination. | [Evidence](docs/a4/evidence-living.md) · [screenshots and records](docs/a4/evidence-living/README.md) | [Three Living JSONL files and export provenance](docs/a4/session-logs-living/README.md) |
+| Jiashen Du | Accumulated: supervised the delta specification and implementation; uploaded acceptance/regression evidence, intervention records and probe results. | [Evidence](docs/a4/evidence-accumulated.md) | [Three Accumulated JSONL files](docs/a4/session-logs-accumulated/) |
+| Qingyuan Yao | Discarded: supervised the replacement specification and implementation; uploaded development records, personal Step 5 evidence, checks, probe response and session logs. | [Evidence](docs/a4/evidence-discarded.md) · [check results](docs/a4/evidence-discarded/checks-branch/summary.md) · [development records](docs/a4/development-discarded/README.md) | [Five Discarded JSONL files](docs/a4/session-logs-discarded/) |
 
-Shared materials: [Change request analysis](docs/a4/analysis.md), [quality requirement, acceptance criteria and V2 baseline](docs/a4/quality-requirement.md), [baseline evidence](docs/a4/baseline-evidence/README.md), [A4 goal model](docs/a4/goal-model-a4.md), and the [official starter kit](a4-kit/README.md).
+The original transcripts share the `docs/a4` parent folder and remain separated
+into `session-logs-living`, `session-logs-accumulated` and
+`session-logs-discarded`. Existing member evidence, raw logs and mode implementation
+branches are preserved. The [official starter kit](a4-kit/README.md) is unchanged.
 
-V3 deployment, the RTM update and the A4 Learning Log remain to be completed. The existing [Prototype V2](https://rideclear-a3-v2-shuxin-20261107.tomato-star.chatgpt.site) remains available for comparison.
+Before final submission: complete and reconcile the supplied Learning Log,
+publish V3 separately while retaining V2, and replace the V3 status with its actual
+returned URL. The course submission is the same repository URL; **no final course
+submission has been made**.
 
 ## Team GitHub accounts
 
