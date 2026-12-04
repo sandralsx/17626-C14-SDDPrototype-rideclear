@@ -29,7 +29,7 @@ for this update. V3 has not yet been published as a public website.
 | 3. Change Request Analysis | [Analysis, comparison, ranking and request selection](docs/a4/analysis.md) · [A4 goal-model overlay](docs/a4/goal-model-a4.md) |
 | 4. Quality Requirement and Evidence | [Shared quality requirement, three ACs and baseline](docs/a4/quality-requirement.md) · [baseline records](docs/a4/baseline-evidence/README.md). All three members' records are linked below. |
 | 5. Traceability Matrix | [Selected Living V3 RTM](docs/traceability-v3.md) · [CSV](docs/traceability-v3.csv). [Historical V2 RTM](docs/traceability-v2.md) remains unchanged. |
-| 6. Learning Log | [User-supplied Learning Log](docs/a4/learning-log-a4.md). The Qingyuan member subsection is still empty, and its comparison text has not yet been updated for the newly uploaded Discarded evidence. The supplied text is preserved rather than rewritten in this update. |
+| 6. Learning Log | [User-supplied Learning Log](docs/a4/learning-log-a4.md). The Qingyuan member subsection still needs completion. The mode comparison has been updated from all three members' submitted evidence; other supplied member prose is retained. |
 
 ### Roles and Responsibilities: Assignment 4
 
