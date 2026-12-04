@@ -1,7 +1,7 @@
 # V3 requirements traceability: selected Living branch
 
-**Local review version, 2026-12-03.** Selected branch: `a4-living-liushuxin`, source
-commit `1493d55fe508bb1547ac441f24472b3ca5015da2`. V3 is prepared locally and has **no published V3 URL**.
+**V3 release, 2026-12-04.** Selected branch: `a4-living-liushuxin`, source
+commit `1493d55fe508bb1547ac441f24472b3ca5015da2`. V3 is available at the [public V3 URL](https://rideclear-a4-v3-c14.tomato-star.chatgpt.site). [Release provenance](release-v3.md).
 
 This matrix extends the [A3 V2 matrix](traceability-v2.md) and preserves its eight
 goal-level rows and their provenance. The V2 files remain unchanged. Four inherited

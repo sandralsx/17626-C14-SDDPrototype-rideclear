@@ -1,0 +1,29 @@
+{
+  "prototype": "V3",
+  "selected_mode": "Living spec",
+  "branch": "a4-living-liushuxin",
+  "source_commit": "1493d55fe508bb1547ac441f24472b3ca5015da2",
+  "evaluated_implementation_commit": "6b2e2e51d278727241110493c1dfc93259032580",
+  "application_modified": false,
+  "site_project_id": "appgprj_6b1324b861288191b80059f893de7db2",
+  "site_source_commit": "5ab703a6cdd540aab8314c5beaa9af3531f10cfc",
+  "site_version_id": "appgprj_6b1324b861288191b80059f893de7db2~appgver_e322b55355ac8191b9933a55c5da3e16",
+  "site_version_number": 1,
+  "deployment_id": "appgdep_6b13251b9d348191adf493e6a02d14bb",
+  "deployment_status": "succeeded",
+  "deployed_at": "2026-12-04T20:40:04.722469+00:00",
+  "public_url": "https://rideclear-a4-v3-c14.tomato-star.chatgpt.site",
+  "access_mode": "public",
+  "access_revision": 2,
+  "access_updated_at": "2026-12-04T20:41:38.064984+00:00",
+  "v2_url": "https://rideclear-a3-v2-shuxin-20261107.tomato-star.chatgpt.site",
+  "v2_site_unchanged": true,
+  "asset_manifest": "a4/v3-local/build-manifest.json",
+  "validation": "a4/v3-local/validation.json",
+  "verification": {
+    "automated_tests_passed": 34,
+    "automated_tests_failed": 0,
+    "source_hashes_match": true,
+    "browser_acceptance": "Existing Living Step 5 evidence; no new deployed browser acceptance run."
+  }
+}

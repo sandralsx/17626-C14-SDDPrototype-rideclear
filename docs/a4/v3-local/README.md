@@ -1,8 +1,7 @@
-# Prototype V3: local release preparation
+# Prototype V3: build and release
 
-**Status: prepared and verified locally; not deployed as a public website.**
-The V3 preparation and RTM are included in the authorized GitHub material update.
-No V3 Site, public V3 URL or final course submission has been created.
+**Status: published as a separate public Site on 2026-12-04.**
+[Open V3](https://rideclear-a4-v3-c14.tomato-star.chatgpt.site) · [release provenance](../../release-v3.md).
 
 | Item | Value |
 | --- | --- |
@@ -33,17 +32,9 @@ builds its preserved V2 application; use the explicit V3 preparation command abo
 [Build manifest](build-manifest.json) · [local validation](validation.json) ·
 [updated RTM](../../traceability-v3.md).
 
-## Publication remaining after local review
+## Published release
 
-When publication is later authorized, publish the contents of `dist/v3` to a **new,
-separate V3 deployment**, then record its actual returned URL here and in the
-README. Do not reuse the existing V2 Site identity in `.openai/hosting.json`,
-overwrite the V2 deployment, invent a URL or run a helper that synchronizes source
-while the local-only instruction is in effect. No new Site ID has been registered.
-The static output contains only the five application assets, not logs, interviews,
-specifications or the Learning Log reference draft.
+The five verified assets were published to a new V3 Site, with a separate Site identity and origin. The existing V2 Site and its hosting manifest are unchanged. The deployed package contains application assets and hosting metadata; academic documents and raw session logs remain in the group repository.
 
-After publication, V2 and V3 must both be available at evaluation time. An online
-V3 URL and completion/reconciliation of the user-supplied Learning Log remain
-outstanding. Qingyuan's formal evidence, probe and five session logs are now
-available on the default branch.
+[Release record](../../release-v3.md) · [machine-readable deployment metadata](../../release-v3.json).
+The build manifest above records the original local preparation; publication status and the actual URL are recorded in the release metadata.
